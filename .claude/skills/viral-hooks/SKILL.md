@@ -43,6 +43,11 @@ narrative fails.
 
 ## Operating principles (read these first, apply throughout)
 
+0. **House rule: Belief → Flip.** Every hook first states what the viewer
+   believes, then why it's wrong, with a specific, true reason the video proves.
+   Full spec: `hook-writer/references/belief-flip.md`. Use the archetypes and
+   tactics below to sharpen the belief and the flip, not to replace the structure.
+
 1. **The hook is the gate, not an ornament.** TikTok, Reels, and Shorts
    decide within roughly 1.5 to 3 seconds whether to keep distributing. If
    the hook fails, nothing else in the video matters.

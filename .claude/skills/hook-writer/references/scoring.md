@@ -5,6 +5,7 @@ the method and the rubric.
 
 ## The method: generate many, keep one
 
+0. **House rule:** every candidate is Belief → Flip (`belief-flip.md`); apply its scoring add-on too.
 1. **Generate 5–10** candidate hooks for the piece, deliberately spanning *different
    mechanisms* (curiosity, contrarian, specificity, story, stakes, question…). Forcing variety
    is what surfaces the strong angle you wouldn't have found by polishing the first idea.

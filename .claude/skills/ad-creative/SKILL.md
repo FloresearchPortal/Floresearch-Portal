@@ -17,7 +17,7 @@ If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or 
 Check its **Learnings** section before drafting: angles, offers, and formats already tested there shouldn't be re-proposed as new ideas, and active lessons apply unless the user says otherwise.
 
 **Check for the shared brand profile:**
-If `brand-profile.md` and/or `voice.md` exist (created by the `brand-profile` and `voice-builder` skills), read them first. They are this project's source of truth for identity, audience, positioning, voice, narrative themes, and guardrails. Every headline, hook, and video ad script must stay on-voice and on-narrative. Also load the `roman-urdu-style` skill: ad copy and scripts are written natively in Roman Urdu (Urdu-English mix, locked spellings), not translated from English.
+If `brand-profile.md` and/or `voice.md` exist (created by the `brand-profile` and `voice-builder` skills), read them first. They are this project's source of truth for identity, audience, positioning, voice, narrative themes, and guardrails. Every headline, hook, and video ad script must stay on-voice and on-narrative. Also load the `roman-urdu-style` skill: ad copy and scripts are written natively in Roman Urdu (Urdu-English mix, locked spellings), not translated from English. Video and primary-text hooks follow the house **Belief → Flip** rule (`hook-writer/references/belief-flip.md`): state the viewer's belief, then a specific, true reason it's wrong. Never as an empty "it's not X, it's Y".
 
 **Check for a brand file too:**
 If `.agents/brand.md` or `.agents/design.md` exists, read whichever is there before asking about brand assets. Take colors, type, logo files, and imagery style from them, so visuals match the brand without the user restating them.

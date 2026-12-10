@@ -68,6 +68,11 @@ earned rather than baited.
 
 ## Step 3 — Generate many, across different mechanisms
 
+**House rule: every hook is Belief → Flip** (see `references/belief-flip.md`): first state what the
+viewer believes, then why it's wrong, with a specific, true reason the video proves. For this brand,
+vary the *belief* and the *flip type* instead of the mechanism; the mechanism list below is raw material
+for the flip.
+
 Write **5–10 candidate hooks**, deliberately using *different mechanisms* from
 `references/mechanisms.md` (curiosity gap, contrarian, stakes, specificity, identity, story,
 mistake, transformation, question, timeliness, authority). Variety is the point — the goal is
@@ -89,12 +94,14 @@ not the truth.
 
 ## Deliver options, recommend one
 
-Give the user **2–3 distinct hooks** built on different mechanisms, then recommend one with a
+Give the user **2–3 distinct Belief → Flip hooks** (different beliefs or flip types), in the output format
+from `references/belief-flip.md`, then recommend one with a
 one-line reason tied to the goal/format. Real alternatives beat a single take, and seeing
 different mechanisms helps the user feel why one lands hardest.
 
 ## Quality bar — self-check
 
+- Is it **Belief → Flip**: a belief the viewer recognises as theirs, then a specific, true why?
 - Does the hook open a **gap** a stranger needs to close?
 - Is it **specific** (a real number, detail, or claim), not vague?
 - Is it **true** — does the content pay it off without a bait-and-switch?

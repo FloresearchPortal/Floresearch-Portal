@@ -38,7 +38,7 @@ promise, kept* is the cleanest path to reach. Cut every second that isn't earnin
 
 ## The framework: WATCH
 (Depth: `references/the-watch-framework.md`.)
-- **W — Win the first 3 seconds:** ~50–60% of drop-off is here. Most striking frame first, no intro/logo/"hey
+- **W — Win the first 3 seconds** (house rule: hooks are Belief → Flip, see hook-writer/references/belief-flip.md): ~50–60% of drop-off is here. Most striking frame first, no intro/logo/"hey
   guys"; a layered hook (visual + on-screen text + verbal ≈ 3× the hold); shot-list 5 hook variants to test.
 - **A — Arc with open loops:** Hook → Body → Payoff → CTA/loop; open a loop early, number the points, change the
   visual every ~2–4s, and cut any line that doesn't grab, teach, or set up a payoff.

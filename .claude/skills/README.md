@@ -43,6 +43,10 @@ License texts are in `_licenses/`. The `evals/` test folders were left out.
 
 ## Local modifications
 
+- **House hook rule (Belief → Flip):** every hook states the viewer's belief, then why it's wrong.
+  Spec in `hook-writer/references/belief-flip.md`; wired into `hook-writer` (steps, scoring),
+  `viral-hooks`, `short-form-video-script`, `ad-creative`, `roman-urdu-style` and `CLAUDE.md`.
+
 - **Roman Urdu:** added the project's own `roman-urdu-style` skill and wired it into the
   brand-loading step of `brand-profile`, `voice-builder`, `hook-writer`, `viral-hooks`,
   `short-form-video-script`, `tiktok-script`, `reels-script`, `facebook-strategy`,

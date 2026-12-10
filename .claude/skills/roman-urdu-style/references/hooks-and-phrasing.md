@@ -4,6 +4,12 @@ These are **patterns**, not templates to fill in blindly. Every hook must be ext
 truth of the video (hook-writer, Step 2) and pass the brand's guardrails. The finance examples
 are illustrative only: swap in the real topic and real numbers, never invent a stat.
 
+## House rule first: Belief → Flip
+
+Every hook states the viewer's belief, then why it's wrong. Full spec, openers, flip types and
+examples: `hook-writer/references/belief-flip.md`. Use the patterns below as raw material for the
+**flip** line (or for openers in captions/carousels), not as standalone hooks.
+
 ## Hook patterns by mechanism
 
 | Mechanism | Pattern | Example (illustrative) |
