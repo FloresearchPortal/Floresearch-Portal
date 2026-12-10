@@ -2,7 +2,7 @@
 
 These are **patterns**, not templates to fill in blindly. Every hook must be extracted from the
 truth of the video (hook-writer, Step 2) and pass the brand's guardrails. The finance examples
-are illustrative only: swap in the real topic and real numbers, never invent a stat.
+are illustrative only (commodity/PMEX niche): swap in the real topic and real numbers, never invent a stat.
 
 ## House rule first: Belief → Flip
 
@@ -14,16 +14,16 @@ examples: `hook-writer/references/belief-flip.md`. Use the patterns below as raw
 
 | Mechanism | Pattern | Example (illustrative) |
 |---|---|---|
-| Mistake | "Yeh galti [audience] karte hain…" | "Naye investors yeh galti sabse pehle karte hain." |
-| Curiosity gap | "Koi aapko yeh nahi batata ke…" | "Koi aapko yeh nahi batata ke dividend kab milta hai." |
-| Contrarian | "[Common belief]? Bilkul galat." | "Stock market sirf ameeron ke liye hai? Bilkul galat." |
-| Specificity | "[Specific number] mein [result]" | "Rs 5,000 se portfolio kaise shuru karein, 3 steps mein." |
-| Stakes | "Agar aap [action] kar rahe hain, toh ruk jayein." | "Agar aap sirf tips pe invest kar rahe hain, toh ruk jayein." |
-| Identity | "Agar aap [identity] hain, yeh aapke liye hai." | "Agar aap salary wale hain aur saving nahi hoti, yeh dekhein." |
-| Story | "Pichle saal maine [real thing]…" | "Pichle saal maine ek share 2 din mein bech diya. Badi galti thi." |
+| Mistake | "Yeh galti [audience] karte hain…" | "Naye traders yeh galti sabse pehle karte hain." |
+| Curiosity gap | "Koi aapko yeh nahi batata ke…" | "Koi aapko yeh nahi batata ke margin pe loss kaise banta hai." |
+| Contrarian | "[Common belief]? Bilkul galat." | "Gold aur oil ki trading sirf baray players ke liye hai? Bilkul galat." |
+| Specificity | "[Specific number] mein [result]" | "Sone ki qeemat 3 cheezon se move karti hai." |
+| Stakes | "Agar aap [action] kar rahe hain, toh ruk jayein." | "Agar aap bina stop loss ke trade kar rahe hain, toh ruk jayein." |
+| Shared situation | "Agar aapke saath bhi [shared situation]…" (never name a demographic) | "Agar aap bhi har roz sone ka rate check karte hain, yeh dekhein." |
+| Story | "Pichle saal maine [real thing]…" | "Pichle saal maine bina plan ke gold ka trade kiya. Badi galti thi." |
 | Question | Direct question the viewer can't ignore | "Aapka paisa bank mein pada pada kam ho raha hai, pata hai?" |
-| Before/after | "Pehle [before]. Ab [after]." | "Pehle mujhe PSX ka P bhi nahi pata tha." |
-| Timeliness | "Aaj [event] hua, iska aap pe kya asar hai?" | "Budget aa gaya. Aapki savings pe iska kya asar hoga?" |
+| Before/after | "Pehle [before]. Ab [after]." | "Pehle mujhe PMEX ka naam bhi nahi pata tha." |
+| Timeliness | "Aaj [event] hua, iska aap pe kya asar hai?" | "Sona aaj itna kyun gira? Aapke liye iska kya matlab hai?" |
 
 **Three layers at once (from hook-writer / viral-hooks):** the first frame (visual), the first
 spoken words, and the on-screen card must all hit in the first 1–3 seconds. The on-screen card
@@ -39,9 +39,9 @@ is the hook's punch in 3–7 words: "Yeh galti mat karein ❌", "Rs 5,000 se shu
 
 ## CTAs that sound native (one per video, tied to the value)
 - Saves: "Isko save kar lein, baad mein kaam aayega."
-- Sends: "Us dost ko bhejein jo hamesha 'kal se invest karunga' kehta hai."
+- Sends: "Us dost ko bhejein jo har roz sone ka rate poochta hai."
 - Follow: "Aise aur tips ke liye follow karein."
-- Comment: "Comment mein likhein: aapne pehla share kaun sa liya?"
+- Comment: "Comment mein likhein: aap sona, oil ya dollar, kis pe sabse zyada nazar rakhte hain?"
 - Lead / link: "Link bio mein hai."
 
 ## Banned (sounds translated, AI-generated, or kills retention)

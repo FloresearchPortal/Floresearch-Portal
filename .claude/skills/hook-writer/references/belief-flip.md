@@ -29,7 +29,7 @@ and familiar. Reels give about 3 seconds for both beats. The card version must w
 - "Sab kehte hain…"
 - "Hum sab ko sikhaya gaya hai ke…"
 - "Agar aap samajhte hain ke…, toh…"
-- The belief as a question: "Stock market jua hai?"
+- The belief as a question: "Commodity trading jua hai?"
 - Borrowed authority: "Ghar walon ne bhi kaha hoga…"
 
 ## Flip types (generate across these)
@@ -75,15 +75,18 @@ Score each 0–2:
 - **Flip type:** and why it should work
 - **The body must prove:** the one thing the video has to show to pay off the flip
 
-## Examples (illustrative, investing niche; real numbers must come from real sources)
+## Examples (illustrative, PMEX / commodities; real numbers must come from real sources)
+
+Every belief below is shared across students, salaried employees, businessmen and housewives.
+Each flip must still pass the brand-profile guardrails (futures risk line, leverage honesty).
 
 | Belief | Flip | Flip type |
 |---|---|---|
-| "Aap sochte hain stock market jua hai." | "Jua mein aap andaza lagate hain; investment mein aap ek business ka hissa kharidte hain." | Mechanism |
-| "Aapko lagta hai paisa bank mein safe hai." | "Safe hai, lekin inflation har saal uski value kha rahi hai." | Half-true |
-| "Share gira? Aap sochte hain foran bech dein." | "Aksar yahi panic selling asli loss lock kar deti hai." | Consequence |
-| "Sab kehte hain sasta share achi deal hai." | "Price kam hone ka matlab value zyada nahi hota." | Reframe |
-| "Aap sochte hain dividend free paisa hai." | "Dividend ke baad share price usi hisaab se adjust ho jati hai." | Mechanism |
-| "Agar aap samajhte hain ke 10 alag shares matlab diversification…" | "…toh agar sab ek hi sector mein hain, aap diversified nahi." | Mechanism |
-| "Invest karne ke liye lakhon chahiye?" | "Shuru karne ke liye amount nahi, plan chahiye." | Reframe |
-| "Main bhi sochta tha tips wale groups paisa banwate hain." | "Phir dekha, paisa sirf unka ban raha tha jo tips bech rahe the." | Story |
+| "Aap sochte hain commodity trading jua hai." | "Jua andaze pe chalta hai; yahan regulated exchange, research aur risk management hota hai. Risk phir bhi real hai." | Half-true |
+| "Aapko lagta hai sona sirf jewellery ki dukaan se milta hai." | "PMEX pe gold ki price pe trade hota hai, lekin yeh futures contract hai, locker wala sona nahi." | Mechanism |
+| "Sab kehte hain Rs 10,000 se trading matlab kam risk." | "Margin ki wajah se loss poori contract value pe hota hai, sirf deposit pe nahi." | Consequence |
+| "Aap sochte hain sona hamesha upar hi jata hai." | "Sona bhi girta hai; iski price dollar, interest rates aur duniya bhar ki demand se move karti hai." | Mechanism |
+| "Aap sochte hain petrol ki qeemat Pakistan mein hi tay hoti hai." | "Aadha sach hai. Taxes yahan lagte hain, lekin jarr international crude oil ki price hai." | Half-true |
+| "Aapko lagta hai global markets sirf bahar ke logon ke liye hain." | "PMEX ke zariye Pakistan mein reh kar gold, oil aur bade global indices pe trade hota hai." | Mechanism |
+| "Main bhi sochta tha signals wale groups paisa banwate hain." | "Phir dekha, pakka paisa sirf unka ban raha tha jo signals bech rahe the." | Story |
+| "Dollar ka rate barhe toh aam aadmi kuch nahi kar sakta?" | "Pehla qadam samajhna hai: rupee ki value aapki savings aur mehngai dono pe asar karti hai." | Reframe |

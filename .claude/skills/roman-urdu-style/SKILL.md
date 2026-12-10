@@ -36,9 +36,10 @@ stakes); rebuild the line from scratch in Roman Urdu. Native hook patterns:
 ### 2. The mix: Urdu grammar, English where people actually say English
 - **Urdu carries the sentence:** grammar, verbs, connectives, emotion, punchlines.
 - **English for the words people genuinely say in English:** technical and everyday terms like
-  stock, market, share, profit, loss, investment, portfolio, dividend, return, account, app,
-  tips, mistake, strategy, budget, salary, online, update, risk, plan.
-- **English verb + karna/hona** is natural: "invest karein," "check karo," "save kar lein,"
+  gold, silver, crude oil, market, trade, trader, futures, contract, margin, leverage, lot,
+  profit, loss, risk, stop loss, chart, rate, dollar rate, account, app, demo account, tips,
+  mistake, strategy, budget, salary, online, update, plan.
+- **English verb + karna/hona** is natural: "trade karein," "check karo," "save kar lein,"
   "update hua," "loss ho gaya."
 - **Avoid formal or literary Urdu** nobody says on camera: sarmaya kaari, mutaliq, chunanche,
   baraye meherbani, ba-zaat-e-khud. Say "investment," "ke baare mein," "toh," "please."
@@ -76,15 +77,17 @@ Urdu. Time every script by **seconds per beat**:
 - **Captions:** same mix and spellings. Put the keyword phrase in the first line.
 - **Search keywords (TikTok + Instagram SEO):** Pakistani users search in both, so use **both
   forms**: a Roman Urdu phrase spoken in the first 3 seconds and repeated on-screen and in the
-  caption ("stock market mein invest kaise karein"), plus English keywords
-  ("PSX investing for beginners").
+  caption ("gold trading kaise hoti hai," "sone ka rate kyun barhta hai"), plus English keywords
+  ("PMEX gold trading for beginners," "commodity trading Pakistan").
 - **Hashtags:** 3–5, mixing English niche tags and Pakistan-specific tags (for example
-  #PSX #StockMarketPakistan #InvestingTips #PaisaKaise). No generic giant tags.
+  #FloretCapitals #PMEX #GoldRate #CommodityTrading #DollarRate). No generic giant tags. This
+  agent covers PMEX only: no #PSX or stock-market tags.
 
 ## Compliance in Roman Urdu
 Carry over every guardrail and compliance rule from brand-profile.md. For financial or other
 YMYL topics, say the disclaimer in plain Roman Urdu when the brand profile requires one (e.g.
-"Yeh financial advice nahi hai, apni research zaroor karein."). Never promise returns ("pakka
+"Futures trading mein high risk hota hai, risk management zaroori hai. Yeh investment advice
+nahi hai."). Never promise returns ("pakka
 munafa," "guaranteed profit"). The brand profile's exact wording overrides this example.
 
 ## Final check before handing over a script
