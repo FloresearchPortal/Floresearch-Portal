@@ -34,7 +34,9 @@ to `hook-writer`. For full script structure, use `short-form-video-script`
 ## Step 0: load the brand first
 
 Before writing any hook, load `brand-profile.md` and `voice.md` if they exist
-(run `brand-profile` first if they don't). Every hook must sound like the
+(run `brand-profile` first if they don't), plus the `roman-urdu-style` skill:
+hooks are written natively in Roman Urdu, never translated from the English
+examples below. Every hook must sound like the
 brand, respect its "never" list and compliance guardrails, and serve the
 campaign objective. A hook that stops the scroll but breaks the brand
 narrative fails.

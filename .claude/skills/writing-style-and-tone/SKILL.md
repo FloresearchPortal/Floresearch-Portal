@@ -40,6 +40,7 @@ counterfeited — no invented anecdotes, no manufactured vulnerability, no stage
 ## Read these first
 1. **voice-builder** — the voice this craft inhabits (the constitution; this skill governs by it).
 2. **brand-profile** + the piece's **format skill** (conventions the craft applies inside).
+3. **roman-urdu-style** — the language layer: natural Roman Urdu, locked spellings, banned translated idioms.
 
 ## The framework: STYLE
 (Depth: `references/the-style-framework.md`.)

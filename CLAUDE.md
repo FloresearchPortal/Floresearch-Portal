@@ -1,0 +1,9 @@
+# Social content (scripts, hooks, captions, ads)
+
+When writing any short-form video script, hook, caption, on-screen text or Meta/TikTok ad copy:
+
+- Write in **natural Roman Urdu with an Urdu-English mix** for a Pakistani audience: native, never
+  translated from English. Follow the `roman-urdu-style` skill (locked spellings, timing by seconds).
+- Load `brand-profile.md` and `voice.md` first if they exist (run the `brand-profile` skill if not),
+  so every script keeps the brand's narrative, themes, objectives and guardrails.
+- Skills live in `.claude/skills/`; see `.claude/skills/README.md`.

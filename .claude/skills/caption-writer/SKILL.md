@@ -31,7 +31,8 @@ Two principles run through everything here:
 
 ## Step 0 — Read the foundation first (required)
 
-Load `brand-profile.md` and `voice.md` before writing a word. The voice fingerprint, the
+Load `brand-profile.md`, `voice.md` and the `roman-urdu-style` skill (all copy for this brand is natural Roman Urdu with an Urdu-English mix, locked spellings, timed in seconds).
+ before writing a word. The voice fingerprint, the
 "never" list, and the brand guardrails are non-negotiable. A caption that doesn't sound like
 them is a failure even if it's clever. If neither exists, run `brand-profile` (and
 `voice-builder` if samples exist) first.

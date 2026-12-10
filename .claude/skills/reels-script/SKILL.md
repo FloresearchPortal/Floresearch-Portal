@@ -36,7 +36,8 @@ how viewers respond — not by follower count. But Reels are not TikToks with a 
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md` and `voice.md`. Voice carries into the spoken script, on-screen text, and
+Load `brand-profile.md`, `voice.md` and the `roman-urdu-style` skill (all copy for this brand is natural Roman Urdu with an Urdu-English mix, locked spellings, timed in seconds).
+. Voice carries into the spoken script, on-screen text, and
 caption. Carry guardrails and compliance rules.
 
 ## Step 1 — Lock the concept, goal, and length tier

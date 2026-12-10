@@ -1,0 +1,58 @@
+# Native Roman Urdu hooks and phrasing
+
+These are **patterns**, not templates to fill in blindly. Every hook must be extracted from the
+truth of the video (hook-writer, Step 2) and pass the brand's guardrails. The finance examples
+are illustrative only: swap in the real topic and real numbers, never invent a stat.
+
+## Hook patterns by mechanism
+
+| Mechanism | Pattern | Example (illustrative) |
+|---|---|---|
+| Mistake | "Yeh galti [audience] karte hain…" | "Naye investors yeh galti sabse pehle karte hain." |
+| Curiosity gap | "Koi aapko yeh nahi batata ke…" | "Koi aapko yeh nahi batata ke dividend kab milta hai." |
+| Contrarian | "[Common belief]? Bilkul galat." | "Stock market sirf ameeron ke liye hai? Bilkul galat." |
+| Specificity | "[Specific number] mein [result]" | "Rs 5,000 se portfolio kaise shuru karein, 3 steps mein." |
+| Stakes | "Agar aap [action] kar rahe hain, toh ruk jayein." | "Agar aap sirf tips pe invest kar rahe hain, toh ruk jayein." |
+| Identity | "Agar aap [identity] hain, yeh aapke liye hai." | "Agar aap salary wale hain aur saving nahi hoti, yeh dekhein." |
+| Story | "Pichle saal maine [real thing]…" | "Pichle saal maine ek share 2 din mein bech diya. Badi galti thi." |
+| Question | Direct question the viewer can't ignore | "Aapka paisa bank mein pada pada kam ho raha hai, pata hai?" |
+| Before/after | "Pehle [before]. Ab [after]." | "Pehle mujhe PSX ka P bhi nahi pata tha." |
+| Timeliness | "Aaj [event] hua, iska aap pe kya asar hai?" | "Budget aa gaya. Aapki savings pe iska kya asar hoga?" |
+
+**Three layers at once (from hook-writer / viral-hooks):** the first frame (visual), the first
+spoken words, and the on-screen card must all hit in the first 1–3 seconds. The on-screen card
+is the hook's punch in 3–7 words: "Yeh galti mat karein ❌", "Rs 5,000 se shuru?".
+
+## Body and retention phrases (natural connectors)
+- Open loop: "Aur teesra point sabse zaroori hai, aakhir tak dekhein." (Only if the third point
+  really is the strongest. Honest promise, kept.)
+- Numbering: "Pehla… Doosra… Teesra…"
+- Pattern interrupt / re-hook: "Lekin yahan twist hai." "Ab asal baat suniye."
+- Proof: "Main aapko dikhata/dikhati hoon." "Yeh dekhein."
+- Payoff: "Toh simple sa rule yeh hai:" "Matlab…"
+
+## CTAs that sound native (one per video, tied to the value)
+- Saves: "Isko save kar lein, baad mein kaam aayega."
+- Sends: "Us dost ko bhejein jo hamesha 'kal se invest karunga' kehta hai."
+- Follow: "Aise aur tips ke liye follow karein."
+- Comment: "Comment mein likhein: aapne pehla share kaun sa liya?"
+- Lead / link: "Link bio mein hai."
+
+## Banned (sounds translated, AI-generated, or kills retention)
+- Intros before the hook: "Assalam o Alaikum dosto, aaj hum baat karenge…"
+- Overused openers: "Kya aap jaante hain ke…" (unless the fact truly surprises)
+- Translated idioms: "game ko next level pe le jao," "yeh ek game changer hai," "deep dive karte hain"
+- Literary Urdu: sarmaya kaari, mutaliq, chunanche, baraye meherbani, ba-zaat-e-khud
+- Hindi-only words: samasya, prashn, vishvas, dhanyavaad, kripya, shuruaat → use masla, sawal, yaqeen, shukriya, please, shuru
+- Hype and guarantees: "pakka munafa," "guaranteed profit," "raaton raat ameer"
+- Rote CTAs: "Like, share, subscribe zaroor karein"
+
+## Quality pass (run on every draft before handing over)
+1. Every word matches `spelling.md` (search for hay, nai, ye, wo, bahut, kia).
+2. Reads like speech: say it out loud. If you stumble, rewrite.
+3. The mix sits right: Urdu grammar, English only where people actually say English.
+4. Nothing on the Banned list.
+5. Hook: true to the content, fires on all three layers, on-screen card ≤ 7 words, works muted.
+6. Every beat has a seconds timestamp; total fits the target length when read aloud.
+7. Keyword phrase in both Roman Urdu and English, spoken early, on-screen and in the caption.
+8. Brand voice, narrative themes, objective and compliance from brand-profile.md respected.

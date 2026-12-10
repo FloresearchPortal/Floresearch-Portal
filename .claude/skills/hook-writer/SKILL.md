@@ -34,7 +34,8 @@ Two ideas run through everything here:
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md` and `voice.md`. A hook in the wrong voice still fails; the fingerprint
+Load `brand-profile.md`, `voice.md` and the `roman-urdu-style` skill (all copy for this brand is natural Roman Urdu with an Urdu-English mix, locked spellings, timed in seconds).
+. A hook in the wrong voice still fails; the fingerprint
 and "never" list apply to the opening line as much as the body. If neither exists, run
 `brand-profile` (and `voice-builder` if samples exist) first.
 

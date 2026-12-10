@@ -32,6 +32,7 @@ shares** (not likes), and **first-hour engagement velocity**. Best for **communi
 ## Read these first
 1. **brand-profile** — positioning, audience, non-negotiables.
 2. **voice-builder** — so posts/Reels/Group copy sound like the brand.
+3. **roman-urdu-style** — all copy is natural Roman Urdu with an Urdu-English mix and locked spellings.
 
 ## The framework: REACH
 (Depth: `references/the-reach-framework.md`.)

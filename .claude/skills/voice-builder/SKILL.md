@@ -123,6 +123,8 @@ If any of these is missing, you're not done.
 - **Spoken vs written:** transcripts reveal natural rhythm but need cleanup rules (filler,
   false starts). Capture the rhythm, note the cleanup.
 - **Multilingual:** analyze per language; voice rarely maps 1:1 across languages.
+- **Roman Urdu samples:** also record the brand's actual spelling habits and Urdu-English mix ratio. If they
+  differ consistently from `roman-urdu-style/references/spelling.md`, note it in voice.md (voice.md wins).
 
 ## Related skills
 

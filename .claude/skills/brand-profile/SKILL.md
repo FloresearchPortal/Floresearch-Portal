@@ -149,6 +149,9 @@ If any of these is missing, you're not done — ask one more question.
 - **Multi-brand / sub-brands:** separate profiles, with a note on what's shared.
 - **Multilingual / multi-market:** capture languages and any market-specific voice or
   compliance shifts.
+- **This project:** the default content language is **Roman Urdu with a natural Urdu-English mix**
+  for a Pakistani audience. Record that under Languages / markets and point to the
+  `roman-urdu-style` skill (locked spellings, phrasing, timing) instead of restating its rules.
 - **B2B vs B2C:** B2B often needs the *practitioner* audience (who follows and shares) and the
   *buyer* (who pays) noted separately — they're rarely the same person.
 

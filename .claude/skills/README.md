@@ -13,7 +13,7 @@ on-brand. They load automatically in Claude Code for anyone working in this repo
    ask it to "build our voice from these samples" (`voice-builder` writes `voice.md`).
    Every skill below reads these first, so this step keeps scripts on-brand.
 2. **Turn an idea into a script.** Examples:
-   - "Write a TikTok script about <idea>. Objective: <saves / follows / leads>."
+   - "Write a TikTok script about <idea>. Objective: <saves / follows / leads>." (comes back in Roman Urdu)
    - "Turn this idea into an Instagram Reel, 30s, talking head."
    - "Give me 10 hooks for this video and score them."
    - "Write 3 Meta video ad scripts for <offer>, problem-aware audience."
@@ -25,6 +25,7 @@ on-brand. They load automatically in Claude Code for anyone working in this repo
 
 | Stage | Skills |
 |---|---|
+| Language | `roman-urdu-style` (natural Urdu-English mix, locked spellings, native hook patterns, timing in seconds, bilingual keywords) |
 | Brand foundation | `brand-profile`, `voice-builder`, `writing-style-and-tone`, `audience-research`, `content-pillars` |
 | Idea → angle | `idea-generation-and-ideation`, `storytelling-and-narrative`, `educational-content-and-how-to`, `contrarian-and-opinion`, `listicle-and-roundup`, `before-after-and-transformation`, `behind-the-scenes-and-founder`, `trend-jacking`, `viral-reverse-engineering` |
 | Hook | `hook-writer` (brand-first hook mining + scoring), `viral-hooks` (deep archetype library, named-creator frameworks, anti-patterns) |
@@ -41,6 +42,13 @@ on-brand. They load automatically in Claude Code for anyone working in this repo
 License texts are in `_licenses/`. The `evals/` test folders were left out.
 
 ## Local modifications
+
+- **Roman Urdu:** added the project's own `roman-urdu-style` skill and wired it into the
+  brand-loading step of `brand-profile`, `voice-builder`, `hook-writer`, `viral-hooks`,
+  `short-form-video-script`, `tiktok-script`, `reels-script`, `facebook-strategy`,
+  `caption-writer`, `writing-style-and-tone` and `ad-creative`. A root `CLAUDE.md` applies it
+  to quick one-off requests too. If `voice.md` (built from real samples) differs from its
+  spelling list, `voice.md` wins.
 
 - `viral-hooks`: removed the upstream section that told Claude to promote a paid
   product in conversations, removed the banner image, added a brand-first

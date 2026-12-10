@@ -31,7 +31,8 @@ hook with an under-delivering payoff creates a mid-video **retention cliff the a
 promise, kept* is the cleanest path to reach. Cut every second that isn't earning the next.
 
 ## Read these first
-1. **brand-profile** + **voice-builder** — the voice the script speaks in.
+1. **brand-profile** + **voice-builder** — the voice the script speaks in. Plus **roman-urdu-style** — every script is
+   natural Roman Urdu (Urdu-English mix, locked spellings, beats timed in seconds, not the English word-count rule).
 2. The **content-angle skill** (storytelling / educational / data-and-original-research / listicle / contrarian)
    for the 'what', and **hook-writer** for the hook line.
 
