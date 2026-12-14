@@ -56,3 +56,24 @@ Presenter pointing at the gold-rate board, with the text "Sone ka rate kaun tay 
 - **Facts:** these are general, well-established mechanics, stated with "aksar" where they're tendencies, not rules. No numbers are used, so no stat needs a source.
 - **Compliance:** no buy/sell call, no prediction, no promise of profit. The futures risk line is spoken, on-screen and in the caption. PMEX is described as futures contracts, not physical gold.
 - **Confirm with the team:** that the PMEX gold contracts you offer track the international gold price (they do for PMEX's international gold futures; check the exact contract names you'll show on screen); the link-in-bio destination; that the board graphic uses no real jeweller's branding.
+
+## Teleprompter (presenter reads straight through)
+
+Aap sochte hain sone ka rate jeweller tay karte hain?
+Aadha sach hai. Board pe woh likhte hain, lekin rate duniya ki gold price aur dollar se banta hai.
+
+Teen cheezein.
+
+Ek, duniya ki gold price, jo dollar mein tay hoti hai.
+
+Do, dollar ka rate. Dollar mehnga, toh yahan sona mehnga, chahe duniya mein price wahi ho.
+
+Teen, duniya ka mahol. Crisis aaye toh log sone ki taraf bhaagte hain. Interest rates barhein toh sona aksar dabaav mein aata hai.
+
+Aur yeh teeno ulta bhi chal sakti hain. Sona girta bhi hai.
+
+Floret Capitals ke saath PMEX pe isi international gold price ke futures contracts trade hote hain. Free account online kholein, link bio mein.
+
+Futures mein risk high hai. Yeh investment advice nahi.
+
+Toh, rate jeweller tay karta hai?
