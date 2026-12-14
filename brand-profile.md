@@ -1,5 +1,5 @@
 # Brand Profile — Floret Capitals
-<!-- version: 0.4 DRAFT · last updated: 2026-12-10 · review: quarterly or on rebrand/pivot/new offer
+<!-- version: 0.5 DRAFT · last updated: 2026-12-14 · review: quarterly or on rebrand/pivot/new offer
      · type: services (regulated financial: PMEX commodity futures brokerage)
      · SCOPE: PMEX / commodities only. PSX is out of scope for this agent (a separate PSX agent handles it).
      · Drafted from floretcapitals.com, flostocks.com and the team's Announcement/Report Studios.
@@ -69,7 +69,8 @@ for one group.** Every script must make sense to all four at once.
 - **We sound ___, never ___:**
   - like a trusted, knowledgeable elder sibling who works in the markets, never like a signals-group hustler
   - simple and clear, never jargon-heavy or textbook
-  - honest about risk every time, never hype, FOMO or fear-mongering
+  - honest about risk every time, never hype, fake urgency or fear-mongering (FOMO only in its
+    honest form; see Content types)
   - warm and respectful to everyone (aap), never condescending to beginners
 - **Words we use:** sona, chandi, crude oil, dollar rate, mehngai, commodity market, futures,
   contract, margin, risk management, stop loss, demo account, training, seekhna, samajhna, plan.
@@ -90,6 +91,28 @@ for one group.** Every script must make sense to all four at once.
 - **Pronunciation guide:** Floret = [TBC: "FLOR-et" or "flo-RET"]; PMEX = [TBC: "P-mex" or
   "P-M-E-X"]; MetaTrader = "Meta-Trader"; tola = "tola".
 
+## Content types (only these two)
+Every script is one of these. Pick one per video and say which in the script header.
+
+### 1. Education
+Explain one thing about gold (or, occasionally, another PMEX market) so simply that all four
+audience groups get it: what moves the gold price, what a futures contract is, how margin and
+leverage work, why gold and the dollar rate are linked, what PMEX is and how it's regulated.
+
+### 2. FOMO (honest FOMO only)
+Make the viewer feel they're missing out, but only on things that are **true and not a profit
+promise**:
+- **Allowed:** missing out on *understanding* ("log sone ka rate roz check karte hain, lekin yeh
+  nahi jaante ke yeh rate kahan se aata hai"); missing out on *access* that genuinely exists
+  ("Pakistan mein reh kar global gold market tak regulated access hai, aur zyada tar log yeh
+  jaante hi nahi"); real, sourced past facts presented as history (e.g. how far the gold price
+  moved over a stated period, with the source), never as a forecast.
+- **Not allowed:** implying the viewer will profit or has lost profit by not trading ("aap ne
+  itna munafa miss kar diya"); price predictions ("sona aur upar jayega"); fake deadlines or
+  scarcity ("aaj hi, warna mauqa nikal jayega"); "sab kama rahe hain, aap peeche reh gaye";
+  any timing advice to buy or sell.
+- Every FOMO script still carries the futures risk line and leverage honesty from Guardrails.
+
 ## Proof
 - **Credentials:** SECP licensed; PMEX TREC No. 183; Broker Fiduciary Rating BFR3; first licensed Research Entity in Northern Pakistan.
 - **Track record:** PMEX broker since 2015; multiple PMEX performance awards [TBC: names/years];
@@ -103,17 +126,18 @@ for one group.** Every script must make sense to all four at once.
 - **Usage rights note:** None recorded; treat all testimonials as not cleared for ads.
 
 ## Offers & CTAs
-- **Primary CTA:** [TBC] Free online PMEX account opening, or free consultation /
-  WhatsApp +92 311 1000183.
-- **Secondary CTAs:** Free training session; demo/simulated account practice; webinars and
-  seminars; daily market updates; follow / save / send.
-- **Products to talk about:** PMEX futures on gold, silver, platinum, copper; crude oil, natural
-  gas; cotton, wheat, corn; global indices (S&P 500, Dow Jones, Nasdaq, FTSE 100); currency pairs
-  (USD/PKR, EUR/USD, GBP/USD, USD/JPY). Platform: MetaTrader 5 (Windows, macOS,
-  Android, iOS). [TBC: which products to lead with]
-- **Hard-sell rules:** Educational videos end with a soft CTA (save, send, free training, demo
-  practice, free consultation), never "abhi account kholein aur kamana shuru karein." [TBC]
-
+- **The only CTA: open an account.** Every script ends with one account-opening CTA, tied to what
+  the video taught. No other CTAs (no save/follow/comment asks, no consultation, no webinar).
+  - Roman Urdu examples: "Floret Capitals ke saath apna PMEX account free mein online kholein,
+    link bio mein hai." · "Gold market ko samajhna shuru karein: free account kholein, link bio
+    mein." [TBC: link destination, e.g. floretcapitals.com account-opening page]
+  - The CTA never promises earnings ("account kholein aur kamana shuru karein" is banned) and is
+    followed or preceded by the risk line.
+- **Product focus: gold first.** Default every video to gold. Silver, crude oil, the dollar
+  rate and global indices appear only occasionally, ideally as context for gold (e.g. "dollar
+  ka rate aur sone ka rishta"). Other PMEX products: platinum, copper, natural gas, cotton,
+  wheat, corn; currency pairs (USD/PKR, EUR/USD, GBP/USD, USD/JPY); global indices (S&P 500,
+  Dow Jones, Nasdaq, FTSE 100). Platform: MetaTrader 5 (Windows, macOS, Android, iOS).
 ## Channels
 - **Active platforms:** Instagram, Facebook, YouTube, LinkedIn (all @floretcapitals).
   [TBC: TikTok handle]
@@ -125,6 +149,10 @@ for one group.** Every script must make sense to all four at once.
   Website and reports are English.
 
 ## Operational defaults (tool skills read these)
+- **On camera:** a human **presenter** speaking directly to camera (talking-head scripts, written
+  for one person to deliver). The presenter speaks as Floret Capitals' host, not as an analyst
+  giving advice. First-person story hooks ("Main bhi sochta tha…") only if true for the
+  presenter; otherwise frame them generally ("Bohat log sochte hain…").
 - **AI & synthetic media policy:** [TBC] Proposed default: no AI avatars or voice clones of real
   staff; AI b-roll allowed for illustration and labelled where platforms require.
 - **Accessibility defaults:** Burned-in captions on every video; alt text on images.
@@ -148,8 +176,9 @@ for one group.** Every script must make sense to all four at once.
     says "safe"; don't carry it into scripts.)
   - No promised or implied returns; mention risk whenever profit comes up; past price moves are
     never presented as predictions.
-  - Specific trade calls (buy/sell gold at X, target, stop) only from the licensed research desk
-    with the full disclaimer. [TBC: allowed in short-form at all? Who reviews before publishing?]
+  - **No buy or sell calls, ever.** No "gold kharidein/bechein," no entry, target or stop levels,
+    no price predictions, no "abhi sahi waqt hai" timing advice. Education and honest FOMO only.
+    [TBC: does anyone review scripts before publishing?]
   - Prices, margins, trading hours, fees and tax must match current official PMEX figures on the
     day of posting.
 - **Competitor rules:** Never name, compare or criticise other brokers.

@@ -4,6 +4,8 @@ When writing any short-form video script, hook, caption, on-screen text or Meta/
 
 - **Scope: Floret Capitals, PMEX / commodities only** (gold, silver, crude oil, global indices,
   currencies). Do not mention PSX, Pakistani stocks or FloStocks; PSX scripts are written separately.
+- **Gold first, presenter on camera, education or honest FOMO only, one CTA (open a free account),
+  no buy/sell calls or price predictions.** Details in `brand-profile.md`.
 - **Universal audience:** every script must be easy for students, salaried employees, businessmen
   and housewives at once. Never target one group (see `brand-profile.md` → Audience).
 

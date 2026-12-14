@@ -37,12 +37,13 @@ is the hook's punch in 3–7 words: "Yeh galti mat karein ❌", "Rs 5,000 se shu
 - Proof: "Main aapko dikhata/dikhati hoon." "Yeh dekhein."
 - Payoff: "Toh simple sa rule yeh hai:" "Matlab…"
 
-## CTAs that sound native (one per video, tied to the value)
-- Saves: "Isko save kar lein, baad mein kaam aayega."
-- Sends: "Us dost ko bhejein jo har roz sone ka rate poochta hai."
-- Follow: "Aise aur tips ke liye follow karein."
-- Comment: "Comment mein likhein: aap sona, oil ya dollar, kis pe sabse zyada nazar rakhte hain?"
-- Lead / link: "Link bio mein hai."
+## CTA (this brand: account opening only, one per video, tied to the value)
+brand-profile.md sets the only CTA: open a free Floret Capitals PMEX account. Native phrasings:
+- "Floret Capitals ke saath apna PMEX account free mein online kholein, link bio mein hai."
+- "Gold market ko samajhna shuru karein: free account kholein, link bio mein."
+- "Account kholna free hai aur online hota hai. Link bio mein."
+Never: "account kholein aur kamana shuru karein" or any earnings promise. Keep the risk line.
+Other CTA types (save, send, follow, comment) are not used for this brand.
 
 ## Banned (sounds translated, AI-generated, or kills retention)
 - Intros before the hook: "Assalam o Alaikum dosto, aaj hum baat karenge…"
