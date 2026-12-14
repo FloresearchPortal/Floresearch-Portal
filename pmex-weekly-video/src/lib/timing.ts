@@ -1,12 +1,13 @@
 import { Input, ALL_FORMATS, UrlSource } from "mediabunny";
 import { staticFile } from "remotion";
 
+/** All values below are in beat frames (30 per second); see BASE_FPS in anim.ts. */
 /** Frames of silence before the voiceover starts in each scene. */
 export const LEAD = 6;
 /** Frames held after the voiceover ends (before the next scene). */
 export const TAIL = 10;
-/** Cross-fade between scenes. */
-export const FADE = 6;
+/** Cross-fade between scenes (beat frames). */
+export const FADE = 12;
 /** Speaking rate used to estimate length when no recording exists yet. */
 export const WORDS_PER_SECOND = 3.0; // brisk Reels narration (~180 wpm)
 

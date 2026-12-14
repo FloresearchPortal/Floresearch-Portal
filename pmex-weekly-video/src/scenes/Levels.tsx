@@ -1,7 +1,6 @@
 import React from "react";
-import { useCurrentFrame } from "remotion";
 import { COLOR } from "../theme";
-import { fmtNum, prog, reveal } from "../lib/anim";
+import { fmtNum, prog, reveal, useVFrame } from "../lib/anim";
 import { RCircle, RLine, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
@@ -11,7 +10,7 @@ const L = 130;
 const R = 950;
 
 export const Levels: React.FC<SceneProps> = ({ week, t }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const d = week.levels;
   const rowH = Math.min(232, 920 / d.items.length);
   const top = 470;

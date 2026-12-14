@@ -4,10 +4,24 @@
 
 Record one file per scene and save it as `public/vo/<file>`. Pause briefly between lines: each line triggers the next animation step.
 
-## Intro → `intro.mp3`  _(~4s)_
+## Hook: three variations (using **C · Question**)
+
+### A · Title card → `intro-headline.mp3`  _(~4s)_
 
 1. Your PMEX week, in ninety seconds.
 2. Metals, energy, indices and currencies. Let's go.
+
+### B · Big numbers → `intro-numbers.mp3`  _(~7s)_
+
+1. Silver, up three percent.
+2. Natural gas, down five.
+3. One week, two very different stories. Here's your PMEX week in ninety seconds.
+
+### C · Question → `intro-question.mp3` ✅ in use  _(~7s)_
+
+1. Gold is knocking on forty-four hundred.
+2. So close. Will it finally break through?
+3. Here's your PMEX week, in ninety seconds.
 
 ## Scoreboard → `scoreboard.mp3`  _(~14s)_
 
@@ -64,4 +78,4 @@ Record one file per scene and save it as `public/vo/<file>`. Pause briefly betwe
 3. Follow Floret Capitals for next week's review.
 
 ---
-Total: 239 words, about 80 seconds at a brisk Reels pace (~180 words/min).
+Total: 246 words, about 82 seconds at a brisk Reels pace (~180 words/min).

@@ -1,7 +1,7 @@
 import React from "react";
-import { Easing, interpolate, useCurrentFrame } from "remotion";
+import { Easing, interpolate } from "remotion";
 import { COLOR, FONT } from "../theme";
-import { fmtPct, prog, reveal } from "../lib/anim";
+import { fmtPct, prog, reveal, useVFrame } from "../lib/anim";
 import { RArrow, RPoly, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
@@ -12,13 +12,13 @@ const PIVOT_Y = 930;
 const HALF = 380;
 
 export const Fx: React.FC<SceneProps> = ({ week, t }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const d = week.fx;
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
-  const tilt = interpolate(f, [b1, b1 + 22], [0, -9], {
+  const tilt = interpolate(f, [b1, b1 + 34], [0, -9], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
-    easing: Easing.bezier(0.34, 1.45, 0.64, 1),
+    easing: Easing.bezier(0.34, 1.3, 0.64, 1),
   });
   const card = 250;
   const cards = d.pairs.map((p, i) => ({ ...p, x: (1080 - (d.pairs.length * card + (d.pairs.length - 1) * 30)) / 2 + i * (card + 30) }));

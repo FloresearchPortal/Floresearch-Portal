@@ -1,14 +1,13 @@
 import React from "react";
-import { useCurrentFrame } from "remotion";
 import { COLOR } from "../theme";
-import { fmtPct, prog, reveal } from "../lib/anim";
+import { fmtPct, prog, reveal, useVFrame } from "../lib/anim";
 import { RLine, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
 import type { SceneProps } from "./types";
 
 export const Scoreboard: React.FC<SceneProps> = ({ week, t }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const d = week.scoreboard;
   const n = d.items.length;
   const top = 500;
@@ -47,8 +46,9 @@ export const Scoreboard: React.FC<SceneProps> = ({ week, t }) => {
                 w={Math.max(len, 6)}
                 h={rowH * 0.6}
                 seed={100 + i}
-                progress={prog(f, starts[i], 12)}
-                fillProgress={prog(f, starts[i] + 8, 16)}
+                wipe={up ? "ltr" : "rtl"}
+                progress={prog(f, starts[i], 16)}
+                fillProgress={prog(f, starts[i] + 8, 20)}
                 opts={{ fill: up ? COLOR.up : COLOR.down, fillStyle: "hachure", hachureGap: 8 }}
               />
             );

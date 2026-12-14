@@ -8,7 +8,8 @@ import type { WeekData } from "./schema";
  *   • `vo` = the voiceover, one line per beat. Each line triggers the next
  *     animation step in its scene, timed to where it falls in the narration.
  *   • Record each scene's voiceover as public/vo/<scene>.mp3
- *     (intro.mp3, scoreboard.mp3, metals.mp3, …). The video then times
+ *     (scoreboard.mp3, metals.mp3, …). The hook is intro-<variant>.mp3,
+ *     e.g. intro-question.mp3. The video then times
  *     itself to the recordings. Without recordings, it estimates timing from word count.
  *   • Headline markup: *amber accent*, ~red (falling)~, ^green (rising)^
  *   • Set `sample: false` once the figures are real.
@@ -22,14 +23,46 @@ export const week: WeekData = {
   musicFile: "",
   musicVolume: 0.12,
 
-  // 1 ─ Title card ─────────────────────────────────────────────────────────
+  // 1 ─ Hook: three variations. Pick one with `variant`. ──────────────────
   intro: {
-    vo: [
-      "Your PMEX week, in ninety seconds.",
-      "Metals, energy, indices and currencies. Let's go.",
-    ],
-    headline: "The week on PMEX,\n*in 90 seconds.*",
-    markets: ["Metals", "Energy", "Indices", "Currencies"],
+    variant: "question", // "headline" | "numbers" | "question"
+
+    // A ─ Title card
+    headline: {
+      vo: [
+        "Your PMEX week, in ninety seconds.",
+        "Metals, energy, indices and currencies. Let's go.",
+      ],
+      headline: "The week on PMEX,\n*in 90 seconds.*",
+      markets: ["Metals", "Energy", "Indices", "Currencies"],
+    },
+
+    // B ─ Big numbers: the week's best and worst mover
+    numbers: {
+      vo: [
+        "Silver, up three percent.",
+        "Natural gas, down five.",
+        "One week, two very different stories. Here's your PMEX week in ninety seconds.",
+      ],
+      kicker: "One week.\nTwo *stories*.",
+      top: { label: "Silver", change: 3.2 },
+      bottom: { label: "Natural gas", change: -5.4 },
+      tagline: "Your PMEX week, *in 90 seconds.*",
+    },
+
+    // C ─ Question: the week's big level
+    question: {
+      vo: [
+        "Gold is knocking on forty-four hundred.",
+        "So close. Will it finally break through?",
+        "Here's your PMEX week, in ninety seconds.",
+      ],
+      headline: "Can gold break\n*$4,400?*",
+      level: 4400,
+      levelLabel: "the ceiling",
+      note: "so close…",
+      tagline: "Your PMEX week, *in 90 seconds.*",
+    },
   },
 
   // 2 ─ Scoreboard: weekly % change across PMEX ───────────────────────────

@@ -1,7 +1,6 @@
 import React from "react";
-import { useCurrentFrame } from "remotion";
 import { COLOR, FONT } from "../theme";
-import { fmtPct, prog, reveal } from "../lib/anim";
+import { fmtPct, prog, reveal, useVFrame } from "../lib/anim";
 import { RLine, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
@@ -12,7 +11,7 @@ const BH = 210;
 const GAP = 30;
 
 export const Indices: React.FC<SceneProps> = ({ week, t }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const d = week.indices;
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
   const n = d.days.length;
@@ -42,8 +41,9 @@ export const Indices: React.FC<SceneProps> = ({ week, t }) => {
             w={BW}
             h={BH}
             seed={300 + i}
-            progress={prog(f, b0 + i * 4, 14)}
-            fillProgress={prog(f, fillAt(i), 14)}
+            progress={prog(f, b0 + i * 4, 18)}
+            fillProgress={prog(f, fillAt(i), 18)}
+            wipe="btt"
             opts={{ fill: bx.change >= 0 ? COLOR.up : COLOR.down, fillStyle: "hachure", hachureGap: 13, fillWeight: 2 }}
           />
           <RLine x1={bx.x} y1={bx.y + 58} x2={bx.x + BW} y2={bx.y + 58} seed={320 + i} progress={prog(f, b0 + i * 4 + 6, 10)} />

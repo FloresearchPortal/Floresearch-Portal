@@ -18,7 +18,18 @@ const words = (s) => s.trim().split(/\s+/).filter(Boolean).length;
 let total = 0;
 let md = `# PMEX Weekly: voiceover script\n\n**${week.weekLabel}**\n\n`;
 md += `Record one file per scene and save it as \`public/${week.voFolder}/<file>\`. Pause briefly between lines: each line triggers the next animation step.\n\n`;
+const hooks = { headline: "A · Title card", numbers: "B · Big numbers", question: "C · Question" };
+md += `## Hook: three variations (using **${hooks[week.intro.variant]}**)\n\n`;
+for (const [v, name] of Object.entries(hooks)) {
+  const lines = week.intro[v].vo;
+  const w = lines.reduce((a, l) => a + words(l), 0);
+  if (v === week.intro.variant) total += w;
+  md += `### ${name} → \`intro-${v}.mp3\`${v === week.intro.variant ? " ✅ in use" : ""}  _(~${Math.round(w / 3)}s)_\n\n`;
+  lines.forEach((l, i) => (md += `${i + 1}. ${l}\n`));
+  md += `\n`;
+}
 for (const [id, title] of scenes) {
+  if (id === "intro") continue;
   const lines = week[id].vo;
   const w = lines.reduce((a, l) => a + words(l), 0);
   total += w;

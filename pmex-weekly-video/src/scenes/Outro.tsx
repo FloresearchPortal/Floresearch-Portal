@@ -1,13 +1,13 @@
 import React from "react";
-import { Img, staticFile, useCurrentFrame } from "remotion";
+import { Img, staticFile } from "remotion";
 import { COLOR, FONT, W } from "../theme";
-import { reveal } from "../lib/anim";
+import { reveal, useVFrame } from "../lib/anim";
 import { Accent, Footnote, Paper, Tag } from "../lib/ui";
 import { beatAt } from "../lib/timing";
 import type { SceneProps } from "./types";
 
 export const Outro: React.FC<SceneProps> = ({ week, t }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const d = week.outro;
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
   const per = Math.max(10, (b1 - b0) / Math.max(1, d.lines.length));

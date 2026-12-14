@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import React, { useId, useMemo } from "react";
 import rough from "roughjs";
 import type { Drawable, Options } from "roughjs/bin/core";
 import { COLOR } from "../theme";
@@ -20,9 +20,34 @@ export const baseOpts = (o: Options = {}): Options => ({
 
 type ShapeFn = (g: typeof gen) => Drawable;
 
+type Wipe = "ltr" | "rtl" | "ttb" | "btt";
+
+const setBounds = (ops: { data: number[] }[]) => {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const op of ops) {
+    for (let i = 0; i + 1 < op.data.length; i += 2) {
+      x0 = Math.min(x0, op.data[i]); x1 = Math.max(x1, op.data[i]);
+      y0 = Math.min(y0, op.data[i + 1]); y1 = Math.max(y1, op.data[i + 1]);
+    }
+  }
+  return { x0: x0 - 4, y0: y0 - 4, x1: x1 + 4, y1: y1 + 4 };
+};
+
+const wipeRect = (b: ReturnType<typeof setBounds>, p: number, dir: Wipe) => {
+  const w = b.x1 - b.x0;
+  const h = b.y1 - b.y0;
+  if (dir === "ltr") return { x: b.x0, y: b.y0, width: w * p, height: h };
+  if (dir === "rtl") return { x: b.x1 - w * p, y: b.y0, width: w * p, height: h };
+  if (dir === "ttb") return { x: b.x0, y: b.y0, width: w, height: h * p };
+  return { x: b.x0, y: b.y1 - h * p, width: w, height: h * p };
+};
+
 /**
- * Renders a rough.js drawable as SVG paths with a "pen drawing" reveal.
- * `progress` animates the outline, `fillProgress` animates hachure fill.
+ * Renders a rough.js drawable as SVG with a smooth "pen drawing" reveal.
+ * - Outline: rough.js draws each edge twice (two pen passes). Both passes are
+ *   traced together in one sweep, so lines draw once, smoothly (no re-draw stutter).
+ * - Hachure fill: revealed with a soft wipe instead of line-by-line flicker.
+ * `progress` animates the outline, `fillProgress` the fill.
  */
 export const RoughShape: React.FC<{
   make: ShapeFn;
@@ -30,39 +55,45 @@ export const RoughShape: React.FC<{
   progress?: number;
   fillProgress?: number;
   opacity?: number;
-}> = ({ make, deps, progress = 1, fillProgress, opacity = 1 }) => {
+  wipe?: Wipe;
+}> = ({ make, deps, progress = 1, fillProgress, opacity = 1, wipe = "ltr" }) => {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const drawable = useMemo(() => make(gen), deps);
+  const uid = "c" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const fp = fillProgress ?? progress;
   const o = drawable.options;
   return (
     <g opacity={opacity}>
       {drawable.sets.map((set, i) => {
         const d = gen.opsToPath(set, o.fixedDecimalPlaceDigits);
-        if (set.type === "fillSketch") {
+        if (set.type === "fillSketch" || set.type === "fillPath") {
           if (fp <= 0) return null;
+          const b = setBounds(set.ops);
+          const id = `${uid}-${i}`;
           return (
-            <path
-              key={i}
-              d={d}
-              fill="none"
-              stroke={o.fill}
-              strokeWidth={o.fillWeight}
-              strokeLinecap="round"
-              pathLength={1}
-              strokeDasharray="1 1"
-              strokeDashoffset={1 - fp}
-            />
+            <g key={i}>
+              <clipPath id={id}>
+                <rect {...wipeRect(b, fp, wipe)} />
+              </clipPath>
+              {set.type === "fillSketch" ? (
+                <path d={d} fill="none" stroke={o.fill} strokeWidth={o.fillWeight} strokeLinecap="round" clipPath={`url(#${id})`} />
+              ) : (
+                <path d={d} fill={o.fill} stroke="none" clipPath={`url(#${id})`} />
+              )}
+            </g>
           );
         }
-        if (set.type === "fillPath") {
-          return <path key={i} d={d} fill={o.fill} opacity={fp} stroke="none" />;
-        }
         if (progress <= 0) return null;
-        return (
+        // Split the two pen passes so they draw simultaneously.
+        const subs = d.split(/(?=M)/).filter((x) => x.trim());
+        const doubled = !o.disableMultiStroke && subs.length >= 2 && subs.length % 2 === 0;
+        const passes = doubled
+          ? [subs.filter((_, k) => k % 2 === 0).join(" "), subs.filter((_, k) => k % 2 === 1).join(" ")]
+          : [d];
+        return passes.map((pd, k) => (
           <path
-            key={i}
-            d={d}
+            key={`${i}-${k}`}
+            d={pd}
             fill="none"
             stroke={o.stroke}
             strokeWidth={o.strokeWidth}
@@ -71,8 +102,9 @@ export const RoughShape: React.FC<{
             pathLength={1}
             strokeDasharray="1 1"
             strokeDashoffset={1 - progress}
+            opacity={k === 1 ? 0.85 : 1}
           />
-        );
+        ));
       })}
     </g>
   );
@@ -86,6 +118,7 @@ type Common = {
   fillProgress?: number;
   opacity?: number;
   opts?: Options;
+  wipe?: Wipe;
 };
 
 export const RRect: React.FC<

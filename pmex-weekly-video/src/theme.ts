@@ -39,4 +39,5 @@ export const COLOR = {
 
 export const W = 1080;
 export const H = 1920;
-export const FPS = 30;
+/** Output frame rate. 60 = smoothest motion (Reels/Shorts accept 60 fps); 30 = faster renders. */
+export const FPS = 60;

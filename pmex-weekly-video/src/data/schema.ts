@@ -34,10 +34,28 @@ export const WeekSchema = z.object({
   musicFile: z.string(),
   musicVolume: z.number().min(0).max(1),
 
+  /** Opening hook. Three variations; `variant` picks the one used in the video. */
   intro: z.object({
-    vo, // beat 0: title · beat 1: market list + sketch
-    headline: z.string(),
-    markets: z.array(z.string()),
+    variant: z.enum(["headline", "numbers", "question"]),
+    // A: title card. beat 0: title · beat 1: market list + candlestick sketch
+    headline: z.object({ vo, headline: z.string(), markets: z.array(z.string()) }),
+    // B: big numbers. beat 0: top mover counts up · beat 1: bottom mover · beat 2: tagline
+    numbers: z.object({
+      vo,
+      kicker: z.string(),
+      top: z.object({ label: z.string(), change: z.number() }),
+      bottom: z.object({ label: z.string(), change: z.number() }),
+      tagline: z.string(),
+    }),
+    // C: question. beat 0: price line climbs to the ceiling · beat 1: "so close" · beat 2: tagline
+    question: z.object({
+      vo,
+      headline: z.string(),
+      level: z.number(),
+      levelLabel: z.string(),
+      note: z.string(),
+      tagline: z.string(),
+    }),
   }),
 
   scoreboard: z.object({
@@ -120,3 +138,12 @@ export const SCENE_IDS = [
   "outro",
 ] as const;
 export type SceneId = (typeof SCENE_IDS)[number];
+export type HookVariant = WeekData["intro"]["variant"];
+
+/** Voiceover lines for a scene (the intro uses the chosen hook variant). */
+export const voFor = (week: WeekData, id: SceneId): string[] =>
+  id === "intro" ? week.intro[week.intro.variant].vo : week[id].vo;
+
+/** Voiceover file for a scene: <voFolder>/<scene>.mp3, hooks as intro-<variant>.mp3 */
+export const voFile = (week: WeekData, id: SceneId) =>
+  `${week.voFolder}/${id === "intro" ? `intro-${week.intro.variant}` : id}.mp3`;

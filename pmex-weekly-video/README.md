@@ -4,13 +4,13 @@ A faceless, voiceover-driven explainer video for the weekly PMEX technical revie
 "sketch-note" style with Floret Capitals branding (Rubik/Karla, Floret gold, amber and charcoal, from floretcapitals.com).
 Built with [Remotion](https://remotion.dev) and rough.js.
 
-**Output:** 1080×1920, 30 fps MP4, about 90 seconds, fast-paced. The bottom ~400 px is kept clear for the Reels/Shorts UI.
+**Output:** 1080×1920, 60 fps MP4 (set `FPS` in `src/theme.ts` to 30 for faster renders), about 90 seconds, fast-paced. The bottom ~400 px is kept clear for the Reels/Shorts UI.
 
 ## Scenes
 
 | # | Scene | What it shows |
 |---|-------|---------------|
-| 1 | Intro | Title card, week, markets covered |
+| 1 | Hook | One of three openers (see below) |
 | 2 | Scoreboard | Weekly % change across PMEX contracts (bars) |
 | 3 | Metals | Gold price line + support / resistance |
 | 4 | Energy | Crude price line + support / resistance |
@@ -19,6 +19,17 @@ Built with [Remotion](https://remotion.dev) and rough.js.
 | 7 | Levels to watch | S2 / S1 / R1 / R2 ladders, last price, bias |
 | 8 | Week ahead | Event calendar, volatility gauge, key question |
 | 9 | Sign-off | Summary lines, Floret Capitals logo, disclaimer |
+
+## Hook variations
+
+Pick one with `intro.variant` in `src/data/week.ts`. Each has its own voiceover lines.
+Preview all three in Studio under **Hooks**.
+
+| Variant | Opens with | Voiceover file |
+|---|---|---|
+| `headline` | Title card "The week on PMEX, in 90 seconds" + candlestick sketch | `intro-headline.mp3` |
+| `numbers` | Best vs worst mover, numbers counting up/down | `intro-numbers.mp3` |
+| `question` | "Can gold break $4,400?": price line climbing to the ceiling | `intro-question.mp3` |
 
 ## Weekly workflow
 
@@ -30,7 +41,7 @@ Built with [Remotion](https://remotion.dev) and rough.js.
    ```bash
    npm run script        # writes VOICEOVER-SCRIPT.md
    ```
-3. **Record one file per scene** into `public/vo/`: `intro.mp3`, `scoreboard.mp3`, `metals.mp3`, `energy.mp3`,
+3. **Record one file per scene** into `public/vo/`: `intro-<variant>.mp3`, `scoreboard.mp3`, `metals.mp3`, `energy.mp3`,
    `indices.mp3`, `fx.mp3`, `levels.mp3`, `ahead.mp3`, `outro.mp3`.
    Each scene stretches to its recording, and each line's animation lands where the line falls in it.
    Without recordings, timing is estimated from word count (~180 words/min). `SPEED` in `src/lib/anim.ts` sets how snappy the animations are.

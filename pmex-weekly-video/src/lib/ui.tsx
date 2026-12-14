@@ -1,7 +1,7 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, staticFile } from "remotion";
 import { COLOR, FONT, W } from "../theme";
-import { prog, reveal } from "./anim";
+import { prog, reveal, useVFrame } from "./anim";
 
 export const PAD = 84;
 
@@ -67,7 +67,7 @@ export const Headline: React.FC<{ text: string; start?: number; size?: number; t
   size = 84,
   top = 250,
 }) => {
-  const frame = useCurrentFrame();
+  const frame = useVFrame();
   return (
     <div
       style={{
@@ -97,7 +97,7 @@ export const Footnote: React.FC<{ text: string; sample?: boolean; top?: number; 
   center,
   start = 6,
 }) => {
-  const frame = useCurrentFrame();
+  const frame = useVFrame();
   return (
     <div
       style={{

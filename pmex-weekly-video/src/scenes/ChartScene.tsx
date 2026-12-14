@@ -1,7 +1,6 @@
 import React from "react";
-import { useCurrentFrame } from "remotion";
 import { COLOR } from "../theme";
-import { drawEase, fmtNum, prog, reveal } from "../lib/anim";
+import { drawEase, fmtNum, prog, reveal, useVFrame } from "../lib/anim";
 import { RCircle, RLine, RPoly } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
@@ -18,7 +17,7 @@ const niceStep = (span: number) => {
 };
 
 export const ChartScene: React.FC<SceneProps & { data: ChartData }> = ({ week, t, data }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const [b0, b1, b2, b3] = [0, 1, 2, 3].map((i) => beatAt(t, i));
   const X0 = 170;
   const X1 = 930;
@@ -40,7 +39,7 @@ export const ChartScene: React.FC<SceneProps & { data: ChartData }> = ({ week, t
   const pts: [number, number][] = data.closes.map((v, i) => [x(i), y(v)]);
   const last = pts[pts.length - 1];
   const lastVal = data.closes[data.closes.length - 1];
-  const lineP = prog(f, b1, Math.max(30, (b2 - b1 - 4) / 0.65), drawEase);
+  const lineP = prog(f, b1, Math.max(30, b2 - b1 - 4), drawEase);
   const toneColor = data.tone === "up" ? COLOR.up : COLOR.down;
   const nearest = [...data.levels].sort((a, b) => Math.abs(a.value - lastVal) - Math.abs(b.value - lastVal))[0];
   const labelBelow = nearest ? nearest.value >= lastVal : data.tone === "up";

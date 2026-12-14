@@ -1,7 +1,7 @@
 import React from "react";
-import { Easing, interpolate, useCurrentFrame } from "remotion";
+import { Easing, interpolate } from "remotion";
 import { COLOR } from "../theme";
-import { prog, reveal } from "../lib/anim";
+import { prog, reveal, useVFrame } from "../lib/anim";
 import { RArc, RCircle, RLine, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
@@ -14,7 +14,7 @@ const GY = 1330;
 const GR = 190;
 
 export const Ahead: React.FC<SceneProps> = ({ week, t }) => {
-  const f = useCurrentFrame();
+  const f = useVFrame();
   const d = week.ahead;
   const [b1, b2, b3] = [1, 2, 3].map((i) => beatAt(t, i));
   const n = d.events.length;
@@ -22,10 +22,10 @@ export const Ahead: React.FC<SceneProps> = ({ week, t }) => {
   const span = Math.max(24, b2 - b1 - 8);
   const at = (i: number) => b1 + (i / n) * span;
   // needle: 0 → left (180°), 1 → right (360°), with an overshoot wobble
-  const v = interpolate(f, [b2, b2 + 26], [0.08, d.gaugeValue], {
+  const v = interpolate(f, [b2, b2 + 40], [0.08, d.gaugeValue], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
-    easing: Easing.bezier(0.3, 1.6, 0.5, 1),
+    easing: Easing.bezier(0.3, 1.35, 0.5, 1),
   });
   const ang = Math.PI + v * Math.PI;
   const needleP = prog(f, b2, 10);
