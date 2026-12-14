@@ -1,82 +1,82 @@
-# PMEX Weekly: voiceover script
+# PMEX Weekly: voiceover script (Roman Urdu)
 
-**Week of Dec 7 – 11, 2026**
+**Week of Dec 7 – 11, 2026** · Voice: Riyan Mughal, Research Analyst, Floret Capitals
 
 Record one file per scene and save it as `public/vo/<file>`. Pause briefly between lines: each line triggers the next animation step.
 
 ## Hook: three variations (using **A · Title card**)
 
-### A · Title card → `intro-headline.mp3` ✅ in use  _(~7s)_
+### A · Title card → `intro-headline.mp3` ✅ in use  _(~8s)_
 
-1. Your PMEX week, in ninety seconds.
-2. I'm Riyan Mughal, research analyst at Floret Capitals.
-3. Metals, energy, indices and currencies. Let's go.
+1. Aap ka PMEX week, sirf 90 seconds mein.
+2. Main hoon Riyan Mughal, Floret Capitals se research analyst.
+3. Metals, energy, indices aur currencies. Chaliye!
 
-### B · Big numbers → `intro-numbers.mp3`  _(~7s)_
+### B · Big numbers → `intro-numbers.mp3`  _(~10s)_
 
-1. Silver, up three percent.
-2. Natural gas, down five.
-3. One week, two very different stories. Here's your PMEX week in ninety seconds.
+1. Silver, 3 percent upar.
+2. Natural gas, 5 percent neeche.
+3. Aik hafta, do bilkul mukhtalif kahaniyan. Yeh hai aap ka PMEX week, 90 seconds mein.
 
-### C · Question → `intro-question.mp3`  _(~7s)_
+### C · Question → `intro-question.mp3`  _(~10s)_
 
-1. Gold is knocking on forty-four hundred.
-2. So close. Will it finally break through?
-3. Here's your PMEX week, in ninety seconds.
+1. Gold 4,400 ke darwaze par dastak de raha hai.
+2. Bas thora sa faasla. Kya yeh level toot jayega?
+3. Yeh hai aap ka PMEX week, 90 seconds mein.
 
 ## Scoreboard → `scoreboard.mp3`  _(~14s)_
 
-1. First, the scoreboard.
-2. Silver led the pack, up over three percent, with gold and copper right behind.
-3. Energy sank. Crude dropped two and a half percent, and natural gas lost five.
-4. Index futures were mixed, and the dollar slipped against the euro.
+1. Sab se pehle, scoreboard.
+2. Silver sab se aage, 3 percent se zyada upar, gold aur copper bhi saath.
+3. Energy mein girawat. Crude dhai percent neeche, natural gas 5 percent.
+4. Indices mixed, aur dollar euro ke muqablay mein kamzor.
 
-## Metals → `metals.mp3`  _(~9s)_
+## Metals → `metals.mp3`  _(~11s)_
 
-1. Gold.
-2. It climbed all week, settling at forty-three eighty-six.
-3. Support sits at forty-three twenty. The ceiling is forty-four hundred.
-4. Break that, and the door opens higher.
+1. Pehle gold.
+2. Poora hafta upar gaya, aur 4,386 par settle hua.
+3. Support 4,320 par hai, aur asal rukawat 4,400 par.
+4. Yeh toota, to rasta upar khulta hai.
 
-## Energy → `energy.mp3`  _(~10s)_
+## Energy → `energy.mp3`  _(~12s)_
 
-1. Crude went the other way.
-2. WTI slid all week, down to fifty-seven forty.
-3. It broke support at fifty-eight fifty, and that level now caps prices.
-4. Next floor: fifty-six dollars.
+1. Crude ki kahani bilkul ulat rahi.
+2. WTI poora hafta phisalta raha, aur 57.40 tak aa gaya.
+3. 58.50 ka support toota, ab yehi resistance hai.
+4. Agla support 56 dollar par hai.
 
-## Indices → `indices.mp3`  _(~7s)_
+## Indices → `indices.mp3`  _(~8s)_
 
-1. Nasdaq 100 futures.
-2. Up Monday, down Tuesday, a big Wednesday, then two soft sessions.
-3. Net result: up four tenths of a percent.
+1. Ab Nasdaq 100 futures.
+2. Monday upar, Tuesday neeche, Wednesday zabardast, phir do kamzor din.
+3. Hafte mein takreeban 0.4 percent upar.
 
-## Currencies → `fx.mp3`  _(~8s)_
+## Currencies → `fx.mp3`  _(~7s)_
 
-1. Currencies.
-2. The dollar softened. EUR/USD gained seven tenths, and the yen firmed.
-3. A weaker dollar lifts metals. One driver, but not the whole story.
+1. Ab currencies.
+2. Dollar kamzor hua, EUR/USD 0.7 percent upar.
+3. Kamzor dollar metals ko sahara deta hai. Aik wajah, poori kahani nahi.
 
-## Levels to watch → `levels.mp3`  _(~11s)_
+## Levels to watch → `levels.mp3`  _(~12s)_
 
-1. Your levels for next week.
-2. Gold: support forty-three twenty, resistance forty-four hundred.
-3. Crude: capped at fifty-eight fifty, support at fifty-six.
-4. Nasdaq: bullish while above twenty-five six hundred.
-5. EUR/USD: watch one seventeen sixty.
+1. Aglay hafte ke ahem levels.
+2. Gold: support 4,320, resistance 4,400.
+3. Crude: rukawat 58.50, support 56.
+4. Nasdaq: 25,600 se upar, bias positive.
+5. EUR/USD: 1.1760 par nazar rakhein.
 
 ## Week ahead → `ahead.mp3`  _(~10s)_
 
-1. Coming up.
-2. US inflation on Tuesday, crude inventories Wednesday, and the Bank of Japan on Friday.
-3. Expect volatility to stay high.
-4. The big question: can gold finally clear forty-four hundred?
+1. Aglay hafte kya hai?
+2. Tuesday US inflation, Wednesday crude inventories, Friday Bank of Japan.
+3. Volatility zyada rehne ka imkaan hai.
+4. Bara sawal: kya gold 4,400 paar kar payega?
 
-## Sign-off → `outro.mp3`  _(~8s)_
+## Sign-off → `outro.mp3`  _(~7s)_
 
-1. Metals strong. Energy weak. Dollar on the back foot.
-2. That's the week on PMEX.
-3. I'm Riyan Mughal for Floret Capitals. See you next week.
+1. Metals mazboot, energy kamzor, aur dollar dabao mein.
+2. Yeh tha PMEX ka hafta.
+3. Main Riyan Mughal, Floret Capitals. Aglay hafte phir milenge.
 
 ---
-Total: 250 words, about 83 seconds at a brisk Reels pace (~180 words/min).
+Total: 273 words, about 88 seconds at a brisk pace (numbers counted as ~3 words).

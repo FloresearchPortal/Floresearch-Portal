@@ -3,9 +3,10 @@ import type { WeekData } from "./schema";
 /**
  * ─────────────────────────────────────────────────────────────────────────────
  *  PMEX WEEKLY TECHNICAL REVIEW: the script for this week's video.
+ *  Voiceover: Roman Urdu. On-screen text: English.
  *
  *  Edit this one file each week.
- *   • `vo` = the voiceover, one line per beat. Each line triggers the next
+ *   • `vo` = the voiceover in Roman Urdu, one line per beat. Each line triggers the next
  *     animation step in its scene, timed to where it falls in the narration.
  *   • Record each scene's voiceover as public/vo/<scene>.mp3
  *     (scoreboard.mp3, metals.mp3, …). The hook is intro-<variant>.mp3,
@@ -31,9 +32,9 @@ export const week: WeekData = {
     // A ─ Title card
     headline: {
       vo: [
-        "Your PMEX week, in ninety seconds.",
-        "I'm Riyan Mughal, research analyst at Floret Capitals.",
-        "Metals, energy, indices and currencies. Let's go.",
+        "Aap ka PMEX week, sirf 90 seconds mein.",
+        "Main hoon Riyan Mughal, Floret Capitals se research analyst.",
+        "Metals, energy, indices aur currencies. Chaliye!",
       ],
       headline: "The week on PMEX,\n*in 90 seconds.*",
       markets: ["Metals", "Energy", "Indices", "Currencies"],
@@ -42,9 +43,9 @@ export const week: WeekData = {
     // B ─ Big numbers: the week's best and worst mover
     numbers: {
       vo: [
-        "Silver, up three percent.",
-        "Natural gas, down five.",
-        "One week, two very different stories. Here's your PMEX week in ninety seconds.",
+        "Silver, 3 percent upar.",
+        "Natural gas, 5 percent neeche.",
+        "Aik hafta, do bilkul mukhtalif kahaniyan. Yeh hai aap ka PMEX week, 90 seconds mein.",
       ],
       kicker: "One week.\nTwo *stories*.",
       top: { label: "Silver", change: 3.2 },
@@ -55,9 +56,9 @@ export const week: WeekData = {
     // C ─ Question: the week's big level
     question: {
       vo: [
-        "Gold is knocking on forty-four hundred.",
-        "So close. Will it finally break through?",
-        "Here's your PMEX week, in ninety seconds.",
+        "Gold 4,400 ke darwaze par dastak de raha hai.",
+        "Bas thora sa faasla. Kya yeh level toot jayega?",
+        "Yeh hai aap ka PMEX week, 90 seconds mein.",
       ],
       headline: "Can gold break\n*$4,400?*",
       level: 4400,
@@ -70,10 +71,10 @@ export const week: WeekData = {
   // 2 ─ Scoreboard: weekly % change across PMEX ───────────────────────────
   scoreboard: {
     vo: [
-      "First, the scoreboard.",
-      "Silver led the pack, up over three percent, with gold and copper right behind.",
-      "Energy sank. Crude dropped two and a half percent, and natural gas lost five.",
-      "Index futures were mixed, and the dollar slipped against the euro.",
+      "Sab se pehle, scoreboard.",
+      "Silver sab se aage, 3 percent se zyada upar, gold aur copper bhi saath.",
+      "Energy mein girawat. Crude dhai percent neeche, natural gas 5 percent.",
+      "Indices mixed, aur dollar euro ke muqablay mein kamzor.",
     ],
     headline: "The week's *scoreboard*",
     // `beat` = which voiceover line reveals the bar
@@ -94,10 +95,10 @@ export const week: WeekData = {
   // 3 ─ Metals: gold chart with key levels ─────────────────────────────────
   metals: {
     vo: [
-      "Gold.",
-      "It climbed all week, settling at forty-three eighty-six.",
-      "Support sits at forty-three twenty. The ceiling is forty-four hundred.",
-      "Break that, and the door opens higher.",
+      "Pehle gold.",
+      "Poora hafta upar gaya, aur 4,386 par settle hua.",
+      "Support 4,320 par hai, aur asal rukawat 4,400 par.",
+      "Yeh toota, to rasta upar khulta hai.",
     ],
     headline: "Gold *knocks*\non $4,400",
     contract: "GOLD · USD/oz",
@@ -139,10 +140,10 @@ export const week: WeekData = {
   // 4 ─ Energy: crude chart with key levels ────────────────────────────────
   energy: {
     vo: [
-      "Crude went the other way.",
-      "WTI slid all week, down to fifty-seven forty.",
-      "It broke support at fifty-eight fifty, and that level now caps prices.",
-      "Next floor: fifty-six dollars.",
+      "Crude ki kahani bilkul ulat rahi.",
+      "WTI poora hafta phisalta raha, aur 57.40 tak aa gaya.",
+      "58.50 ka support toota, ab yehi resistance hai.",
+      "Agla support 56 dollar par hai.",
     ],
     headline: "Crude ~slips~\nthrough support",
     contract: "WTI CRUDE · USD/bbl",
@@ -184,9 +185,9 @@ export const week: WeekData = {
   // 5 ─ Indices: five days ─────────────────────────────────────────────────
   indices: {
     vo: [
-      "Nasdaq 100 futures.",
-      "Up Monday, down Tuesday, a big Wednesday, then two soft sessions.",
-      "Net result: up four tenths of a percent.",
+      "Ab Nasdaq 100 futures.",
+      "Monday upar, Tuesday neeche, Wednesday zabardast, phir do kamzor din.",
+      "Hafte mein takreeban 0.4 percent upar.",
     ],
     headline: "Five days of the\n*Nasdaq*",
     contract: "NASDAQ 100 FUTURES",
@@ -205,9 +206,9 @@ export const week: WeekData = {
   // 6 ─ Currencies: see-saw ────────────────────────────────────────────────
   fx: {
     vo: [
-      "Currencies.",
-      "The dollar softened. EUR/USD gained seven tenths, and the yen firmed.",
-      "A weaker dollar lifts metals. One driver, but not the whole story.",
+      "Ab currencies.",
+      "Dollar kamzor hua, EUR/USD 0.7 percent upar.",
+      "Kamzor dollar metals ko sahara deta hai. Aik wajah, poori kahani nahi.",
     ],
     headline: "The dollar ~softens~",
     lowSide: "US dollar",
@@ -224,11 +225,11 @@ export const week: WeekData = {
   // 7 ─ Levels to watch next week ──────────────────────────────────────────
   levels: {
     vo: [
-      "Your levels for next week.",
-      "Gold: support forty-three twenty, resistance forty-four hundred.",
-      "Crude: capped at fifty-eight fifty, support at fifty-six.",
-      "Nasdaq: bullish while above twenty-five six hundred.",
-      "EUR/USD: watch one seventeen sixty.",
+      "Aglay hafte ke ahem levels.",
+      "Gold: support 4,320, resistance 4,400.",
+      "Crude: rukawat 58.50, support 56.",
+      "Nasdaq: 25,600 se upar, bias positive.",
+      "EUR/USD: 1.1760 par nazar rakhein.",
     ],
     headline: "Levels to *watch*",
     items: [
@@ -243,10 +244,10 @@ export const week: WeekData = {
   // 8 ─ The week ahead ─────────────────────────────────────────────────────
   ahead: {
     vo: [
-      "Coming up.",
-      "US inflation on Tuesday, crude inventories Wednesday, and the Bank of Japan on Friday.",
-      "Expect volatility to stay high.",
-      "The big question: can gold finally clear forty-four hundred?",
+      "Aglay hafte kya hai?",
+      "Tuesday US inflation, Wednesday crude inventories, Friday Bank of Japan.",
+      "Volatility zyada rehne ka imkaan hai.",
+      "Bara sawal: kya gold 4,400 paar kar payega?",
     ],
     headline: "The week *ahead*",
     events: [
@@ -263,9 +264,9 @@ export const week: WeekData = {
   // 9 ─ Sign-off ───────────────────────────────────────────────────────────
   outro: {
     vo: [
-      "Metals strong. Energy weak. Dollar on the back foot.",
-      "That's the week on PMEX.",
-      "I'm Riyan Mughal for Floret Capitals. See you next week.",
+      "Metals mazboot, energy kamzor, aur dollar dabao mein.",
+      "Yeh tha PMEX ka hafta.",
+      "Main Riyan Mughal, Floret Capitals. Aglay hafte phir milenge.",
     ],
     lines: ["Metals ^strong^.", "Energy ~weak~.", "Dollar on the *back foot*."],
     sub: "That's the week on PMEX.",

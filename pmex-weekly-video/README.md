@@ -1,6 +1,6 @@
 # PMEX Weekly: animated technical review (9:16 Reels)
 
-A faceless, voiceover-driven explainer video for the weekly PMEX technical review, in a hand-drawn
+A faceless explainer video with a **Roman Urdu voiceover** and English on-screen text, for the weekly PMEX technical review, in a hand-drawn
 "sketch-note" style with Floret Capitals branding (Rubik/Karla, Floret gold, amber and charcoal, from floretcapitals.com).
 Built with [Remotion](https://remotion.dev) and rough.js.
 
@@ -39,7 +39,7 @@ hook's "Voice of" card, as a byline on every scene, and in the sign-off.
 ## Weekly workflow
 
 1. **Edit `src/data/week.ts`**. This one file holds the script and all the numbers.
-   - `vo`: the voiceover for each scene, one line per beat. Each line triggers the next animation step.
+   - `vo`: the Roman Urdu voiceover for each scene, one line per beat. Write prices as digits (e.g. `4,386`) and the narrator reads them naturally. Each line triggers the next animation step.
    - Headline markup: `*amber accent*`, `~red (falling)~`, `^green (rising)^`.
    - Chart scenes take daily bars as `[open, high, low, close]` (last 20 sessions).
    - Set `sample: false` once the figures are real (this removes the red "sample figures" note).

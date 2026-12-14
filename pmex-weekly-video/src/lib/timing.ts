@@ -9,7 +9,7 @@ export const TAIL = 10;
 /** Cross-fade between scenes (beat frames). */
 export const FADE = 12;
 /** Speaking rate used to estimate length when no recording exists yet. */
-export const WORDS_PER_SECOND = 3.0; // brisk Reels narration (~180 wpm)
+export const WORDS_PER_SECOND = 3.1; // brisk Roman Urdu narration
 
 export type SceneTiming = {
   /** Total scene length in frames. */
@@ -22,7 +22,9 @@ export type SceneTiming = {
   hasVo: boolean;
 };
 
-const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+/** Spoken-length estimate: numbers like "4,386" or "57.40" take about three words to say. */
+const words = (s: string) =>
+  s.trim().split(/\s+/).filter(Boolean).reduce((a, w) => a + (/\d/.test(w) ? 3 : 1), 0);
 
 export const estimateSeconds = (beats: string[]) =>
   beats.reduce((a, b) => a + words(b), 0) / WORDS_PER_SECOND + 0.15 * (beats.length - 1);
