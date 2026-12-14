@@ -29,7 +29,7 @@ export const Indices: React.FC<SceneProps> = ({ week, t }) => {
 
   return (
     <SceneFrame
-      tag={week.tag}
+      tag={week.tag} byline={week.presenter.name}
       headline={d.headline}
       footnote={d.footnote}
       sample={week.sample}

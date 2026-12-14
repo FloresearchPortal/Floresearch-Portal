@@ -3,40 +3,34 @@ import { Img, staticFile } from "remotion";
 import { COLOR, FONT, W } from "../theme";
 import { drawEase, fmtNum, fmtPct, prog, reveal, useVFrame } from "../lib/anim";
 import { RArrow, RCircle, RLine, RPoly, RRect } from "../lib/rough";
-import { Accent, Headline, PAD, Paper, SceneFrame, Tag, Txt } from "../lib/ui";
+import { TradingChart } from "../lib/TradingChart";
+import { Accent, Headline, NameCard, PAD, Paper, SceneFrame, Tag, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
 import type { SceneProps } from "./types";
 
-/* ───────────────────────── A ─ Title card ───────────────────────── */
-
-// Sketch candlesticks: [open, close, high, low] on a 0–100 scale.
-const CANDLES: [number, number, number, number][] = [
-  [20, 32, 36, 15], [32, 27, 38, 22], [27, 41, 46, 25], [41, 50, 55, 38],
-  [50, 43, 53, 39], [43, 57, 62, 41], [57, 66, 71, 53], [66, 60, 69, 56], [60, 78, 83, 58],
-];
+/* ───────────────────────── A ─ Title card (series opener) ───────────────────────── */
 
 const HookHeadline: React.FC<SceneProps> = ({ week, t }) => {
   const f = useVFrame();
   const d = week.intro.headline;
-  const b0 = beatAt(t, 0);
-  const b1 = beatAt(t, 1);
-  const yOf = (v: number) => 1430 - v * 5.2;
+  const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
+  const chart = week.metals;
 
   return (
     <Paper>
-      <div style={{ position: "absolute", top: 330, width: W, display: "flex", justifyContent: "center", alignItems: "center", gap: 18, ...reveal(f, 0, 16) }}>
+      <div style={{ position: "absolute", top: 230, width: W, display: "flex", justifyContent: "center", alignItems: "center", gap: 18, ...reveal(f, 0, 16) }}>
         <Img src={staticFile("brand/floret-icon.png")} style={{ width: 64, height: 61 }} />
         <Tag text={week.tag} size={38} />
       </div>
       <div
         style={{
           position: "absolute",
-          top: 450,
+          top: 330,
           width: W,
           textAlign: "center",
           fontFamily: FONT.head,
           fontWeight: 600,
-          fontSize: 104,
+          fontSize: 100,
           lineHeight: 1.08,
           letterSpacing: -2,
           color: COLOR.ink,
@@ -46,10 +40,10 @@ const HookHeadline: React.FC<SceneProps> = ({ week, t }) => {
       >
         <Accent text={d.headline} />
       </div>
-      <Txt x={W / 2} y={712} anchor="center" size={40} weight={500} color={COLOR.muted} style={reveal(f, b0 + 12, 18)}>
+      <Txt x={W / 2} y={565} anchor="center" size={38} weight={500} color={COLOR.muted} style={reveal(f, b0 + 10, 18)}>
         {week.weekLabel}
       </Txt>
-      <div style={{ position: "absolute", top: 790, width: W, display: "flex", justifyContent: "center", gap: 14 }}>
+      <div style={{ position: "absolute", top: 632, width: W, display: "flex", justifyContent: "center", gap: 14 }}>
         {d.markets.map((m, i) => (
           <div
             key={m}
@@ -58,42 +52,33 @@ const HookHeadline: React.FC<SceneProps> = ({ week, t }) => {
               fontWeight: 800,
               fontSize: 30,
               color: COLOR.ink,
-              border: `3px solid ${COLOR.ink}`,
-              borderRadius: 6,
-              padding: "6px 16px",
-              ...reveal(f, b1 + i * 5, 16),
+              background: "#FFFFFF",
+              border: `2px solid ${COLOR.faint}`,
+              borderRadius: 999,
+              padding: "6px 20px",
+              ...reveal(f, b2 + i * 5, 16),
             }}
           >
             {m}
           </div>
         ))}
       </div>
-      <svg width={W} height={1920} style={{ position: "absolute", inset: 0 }}>
-        <RLine x1={110} y1={1450} x2={970} y2={1450} seed={3} progress={prog(f, b0, 24, drawEase)} />
-        {CANDLES.map(([o, c, h, l], i) => {
-          const x = 165 + i * 94;
-          const start = b0 + 8 + i * 4;
-          const top = yOf(Math.max(o, c));
-          const bot = yOf(Math.min(o, c));
-          return (
-            <g key={i}>
-              <RLine x1={x} y1={yOf(h)} x2={x} y2={yOf(l)} seed={10 + i} progress={prog(f, start, 16, drawEase)} />
-              <RRect
-                x={x - 26}
-                y={top}
-                w={52}
-                h={Math.max(bot - top, 8)}
-                seed={30 + i}
-                wipe="btt"
-                progress={prog(f, start + 4, 16, drawEase)}
-                fillProgress={prog(f, start + 12, 18)}
-                opts={{ fill: c >= o ? COLOR.up : COLOR.down, fillStyle: "hachure", hachureGap: 8, fillWeight: 2.5 }}
-              />
-            </g>
-          );
-        })}
-        <RArrow x1={150} y1={1330} x2={930} y2={960} seed={77} progress={prog(f, b1 + 8, 30, drawEase)} opts={{ stroke: COLOR.amber, strokeWidth: 7, roughness: 1.4 }} head={40} />
-      </svg>
+      <TradingChart
+        f={f}
+        candles={chart.candles}
+        x={50}
+        y={720}
+        w={980}
+        h={600}
+        symbol={chart.contract}
+        decimals={chart.decimals}
+        panelIn={b0}
+        buildStart={b0 + 8}
+        buildDur={Math.max(50, b2 - b0)}
+        startLabel={chart.startLabel}
+        endLabel={chart.endLabel}
+      />
+      <NameCard name={week.presenter.name} role={week.presenter.role} start={b1} top={1360} />
     </Paper>
   );
 };
@@ -151,7 +136,7 @@ const HookNumbers: React.FC<SceneProps> = ({ week, t }) => {
   const d = week.intro.numbers;
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
   return (
-    <SceneFrame tag={week.tag}>
+    <SceneFrame tag={week.tag} byline={week.presenter.name}>
       <Headline text={d.kicker} start={0} size={92} top={250} />
       <Mover f={f} start={b0} y={520} label={d.top.label} change={d.top.change} seed={700} />
       <Mover f={f} start={b1} y={930} label={d.bottom.label} change={d.bottom.change} seed={710} />
@@ -167,7 +152,7 @@ const HookNumbers: React.FC<SceneProps> = ({ week, t }) => {
 const HookQuestion: React.FC<SceneProps> = ({ week, t }) => {
   const f = useVFrame();
   const d = week.intro.question;
-  const closes = week.metals.closes;
+  const closes = week.metals.candles.map((c) => c[3]);
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
 
   const X0 = 110;
@@ -188,7 +173,7 @@ const HookQuestion: React.FC<SceneProps> = ({ week, t }) => {
   const ceilY = y(d.level);
 
   return (
-    <SceneFrame tag={week.tag}>
+    <SceneFrame tag={week.tag} byline={week.presenter.name}>
       <Headline text={d.headline} start={0} size={112} top={240} />
       <svg width={W} height={1920} style={{ position: "absolute", inset: 0 }}>
         <RLine x1={X0 - 20} y1={ceilY} x2={X1 + 110} y2={ceilY} seed={801} progress={prog(f, b0, 22, drawEase)} opts={{ stroke: COLOR.down, strokeWidth: 7, roughness: 0.9 }} />

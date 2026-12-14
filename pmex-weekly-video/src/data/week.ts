@@ -18,6 +18,7 @@ import type { WeekData } from "./schema";
 export const week: WeekData = {
   tag: "PMEX Weekly",
   weekLabel: "Week of Dec 7 – 11, 2026",
+  presenter: { name: "Riyan Mughal", role: "Research Analyst, Floret Capitals" },
   sample: true,
   voFolder: "vo",
   musicFile: "",
@@ -25,12 +26,13 @@ export const week: WeekData = {
 
   // 1 ─ Hook: three variations. Pick one with `variant`. ──────────────────
   intro: {
-    variant: "question", // "headline" | "numbers" | "question"
+    variant: "headline", // series opener. Alternatives: "numbers" | "question"
 
     // A ─ Title card
     headline: {
       vo: [
         "Your PMEX week, in ninety seconds.",
+        "I'm Riyan Mughal, research analyst at Floret Capitals.",
         "Metals, energy, indices and currencies. Let's go.",
       ],
       headline: "The week on PMEX,\n*in 90 seconds.*",
@@ -99,9 +101,28 @@ export const week: WeekData = {
     ],
     headline: "Gold *knocks*\non $4,400",
     contract: "GOLD · USD/oz",
-    closes: [
-      4212, 4198, 4225, 4240, 4231, 4256, 4270, 4249, 4262, 4288, 4301, 4279, 4296, 4318, 4309,
-      4326, 4313, 4352, 4361, 4386.4,
+    // Daily bars: [open, high, low, close]
+    candles: [
+      [4208.2, 4220.1, 4203.3, 4212.0],
+      [4211.9, 4216.5, 4189.3, 4198.0],
+      [4202.9, 4231.2, 4198.3, 4225.0],
+      [4225.6, 4242.2, 4222.3, 4240.0],
+      [4241.3, 4248.0, 4221.9, 4231.0],
+      [4225.2, 4259.8, 4223.3, 4256.0],
+      [4253.0, 4278.9, 4250.1, 4270.0],
+      [4272.0, 4283.0, 4246.4, 4249.0],
+      [4250.9, 4268.7, 4248.0, 4262.0],
+      [4272.2, 4295.2, 4261.8, 4288.0],
+      [4285.7, 4303.1, 4281.7, 4301.0],
+      [4296.8, 4302.1, 4272.0, 4279.0],
+      [4285.6, 4302.1, 4284.1, 4296.0],
+      [4300.5, 4326.3, 4298.1, 4318.0],
+      [4320.1, 4322.6, 4302.2, 4309.0],
+      [4305.8, 4338.7, 4301.7, 4326.0],
+      [4325.4, 4328.8, 4310.1, 4313.0],
+      [4317.1, 4360.5, 4312.9, 4352.0],
+      [4353.1, 4369.2, 4344.3, 4361.0],
+      [4357.8, 4389.2, 4350.9, 4386.4],
     ],
     startLabel: "Nov 13",
     endLabel: "Dec 11",
@@ -125,9 +146,28 @@ export const week: WeekData = {
     ],
     headline: "Crude ~slips~\nthrough support",
     contract: "WTI CRUDE · USD/bbl",
-    closes: [
-      61.2, 60.85, 61.4, 60.9, 60.3, 60.55, 59.8, 60.1, 59.6, 59.25, 59.7, 59.1, 58.95, 59.3, 58.93,
-      59.2, 58.7, 58.1, 57.85, 57.4,
+    // Daily bars: [open, high, low, close]
+    candles: [
+      [61.20, 61.29, 61.12, 61.20],
+      [61.16, 61.28, 60.80, 60.85],
+      [60.80, 61.47, 60.58, 61.40],
+      [61.39, 61.47, 60.70, 60.90],
+      [60.91, 60.98, 60.22, 60.30],
+      [60.36, 60.71, 60.13, 60.55],
+      [60.35, 60.40, 59.61, 59.80],
+      [59.85, 60.16, 59.75, 60.10],
+      [60.12, 60.30, 59.47, 59.60],
+      [59.51, 59.61, 59.09, 59.25],
+      [59.27, 59.79, 59.19, 59.70],
+      [59.74, 60.04, 58.93, 59.10],
+      [59.08, 59.15, 58.78, 58.95],
+      [59.02, 59.34, 58.91, 59.30],
+      [59.28, 59.37, 58.79, 58.93],
+      [59.02, 59.56, 58.77, 59.20],
+      [59.33, 59.52, 58.61, 58.70],
+      [58.84, 59.04, 57.67, 58.10],
+      [58.13, 58.62, 57.70, 57.85],
+      [57.76, 57.94, 57.34, 57.40],
     ],
     startLabel: "Nov 13",
     endLabel: "Dec 11",
@@ -225,7 +265,7 @@ export const week: WeekData = {
     vo: [
       "Metals strong. Energy weak. Dollar on the back foot.",
       "That's the week on PMEX.",
-      "Follow Floret Capitals for next week's review.",
+      "I'm Riyan Mughal for Floret Capitals. See you next week.",
     ],
     lines: ["Metals ^strong^.", "Energy ~weak~.", "Dollar on the *back foot*."],
     sub: "That's the week on PMEX.",

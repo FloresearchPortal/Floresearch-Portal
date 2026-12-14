@@ -122,16 +122,80 @@ export const Footnote: React.FC<{ text: string; sample?: boolean; top?: number; 
   );
 };
 
+/** Simple studio-mic glyph. */
+export const MicIcon: React.FC<{ size?: number; color?: string }> = ({ size = 32, color = COLOR.ink }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round">
+    <rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill={color} />
+    <path d="M5 11a7 7 0 0 0 14 0" />
+    <line x1="12" y1="18" x2="12" y2="21.5" />
+    <line x1="8" y1="21.5" x2="16" y2="21.5" />
+  </svg>
+);
+
+/** "Voice of" lower-third card for the presenter. */
+export const NameCard: React.FC<{ name: string; role: string; start: number; top: number }> = ({ name, role, start, top }) => {
+  const f = useVFrame();
+  const p = prog(f, start, 24);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: PAD,
+        right: PAD,
+        top,
+        display: "flex",
+        alignItems: "center",
+        gap: 26,
+        background: "#FFFFFF",
+        border: `2px solid ${COLOR.faint}`,
+        borderLeft: `12px solid ${COLOR.gold}`,
+        borderRadius: 18,
+        padding: "22px 30px",
+        boxShadow: "0 14px 32px rgba(60, 45, 10, 0.10)",
+        opacity: p,
+        translate: `${(1 - p) * -60}px 0px`,
+      }}
+    >
+      <div
+        style={{
+          width: 84,
+          height: 84,
+          borderRadius: 42,
+          background: COLOR.gold,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          flexShrink: 0,
+        }}
+      >
+        <MicIcon size={46} color={COLOR.ink} />
+      </div>
+      <div>
+        <div style={{ fontFamily: FONT.body, fontWeight: 800, fontSize: 24, letterSpacing: 3, color: COLOR.accent }}>VOICE OF</div>
+        <div style={{ fontFamily: FONT.head, fontWeight: 600, fontSize: 50, color: COLOR.ink, lineHeight: 1.1 }}>{name}</div>
+        <div style={{ fontFamily: FONT.body, fontWeight: 700, fontSize: 30, color: COLOR.muted }}>{role}</div>
+      </div>
+    </div>
+  );
+};
+
 /** Standard scene frame: paper, tag top-left, headline, footnote, plus a full-size SVG layer. */
 export const SceneFrame: React.FC<{
   tag: string;
+  byline?: string;
   headline?: string;
   footnote?: string;
   sample?: boolean;
   svg?: React.ReactNode;
   children?: React.ReactNode;
-}> = ({ tag, headline, footnote, sample, svg, children }) => (
+}> = ({ tag, byline, headline, footnote, sample, svg, children }) => (
   <Paper>
+    {byline ? (
+      <div style={{ position: "absolute", right: PAD, top: 166, display: "flex", alignItems: "center", gap: 8, fontFamily: FONT.body, fontWeight: 700, fontSize: 26, color: COLOR.muted }}>
+        <MicIcon size={28} color={COLOR.accent} />
+        {byline}
+      </div>
+    ) : null}
     <div style={{ position: "absolute", left: PAD, top: 160, display: "flex", alignItems: "center", gap: 16 }}>
       <Img src={staticFile("brand/floret-icon.png")} style={{ width: 52, height: 49 }} />
       <Tag text={tag} size={28} />

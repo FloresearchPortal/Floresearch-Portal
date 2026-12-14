@@ -8,10 +8,11 @@ import { z } from "zod";
 const vo = z.array(z.string());
 
 const chart = z.object({
-  vo, // beat 0: axes · beat 1: price line · beat 2: key levels · beat 3: callout
+  vo, // beat 0: chart panel · beat 1: candles build · beat 2: key levels · beat 3: callout
   headline: z.string(),
   contract: z.string(),
-  closes: z.array(z.number()),
+  /** Daily bars: [open, high, low, close] */
+  candles: z.array(z.tuple([z.number(), z.number(), z.number(), z.number()])),
   startLabel: z.string(),
   endLabel: z.string(),
   decimals: z.number(),
@@ -26,6 +27,8 @@ const chart = z.object({
 export const WeekSchema = z.object({
   tag: z.string(),
   weekLabel: z.string(),
+  /** The voice of the series: shown on the hook name card, every scene's byline and the sign-off. */
+  presenter: z.object({ name: z.string(), role: z.string() }),
   /** While true, footnotes carry a red "sample figures" warning. */
   sample: z.boolean(),
   /** Folder in /public holding one voiceover file per scene: <folder>/<sceneId>.mp3 */
@@ -37,7 +40,7 @@ export const WeekSchema = z.object({
   /** Opening hook. Three variations; `variant` picks the one used in the video. */
   intro: z.object({
     variant: z.enum(["headline", "numbers", "question"]),
-    // A: title card. beat 0: title · beat 1: market list + candlestick sketch
+    // A: title card. beat 0: title + chart · beat 1: presenter name card · beat 2: market list
     headline: z.object({ vo, headline: z.string(), markets: z.array(z.string()) }),
     // B: big numbers. beat 0: top mover counts up · beat 1: bottom mover · beat 2: tagline
     numbers: z.object({

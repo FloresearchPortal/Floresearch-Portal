@@ -2,7 +2,7 @@ import React from "react";
 import { Img, staticFile } from "remotion";
 import { COLOR, FONT, W } from "../theme";
 import { reveal, useVFrame } from "../lib/anim";
-import { Accent, Footnote, Paper, Tag } from "../lib/ui";
+import { Accent, Footnote, MicIcon, Paper, Tag } from "../lib/ui";
 import { beatAt } from "../lib/timing";
 import type { SceneProps } from "./types";
 
@@ -41,7 +41,7 @@ export const Outro: React.FC<SceneProps> = ({ week, t }) => {
       <div
         style={{
           position: "absolute",
-          top: 1080,
+          top: 1060,
           width: W,
           display: "flex",
           justifyContent: "center",
@@ -55,7 +55,28 @@ export const Outro: React.FC<SceneProps> = ({ week, t }) => {
           Floret <span style={{ color: COLOR.amber }}>Capitals</span>
         </div>
       </div>
-      <Footnote text={d.footnote} sample={week.sample} top={1300} center start={b2 + 6} />
+      <div
+        style={{
+          position: "absolute",
+          top: 1225,
+          width: W,
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          gap: 12,
+          fontFamily: FONT.body,
+          fontWeight: 700,
+          fontSize: 32,
+          color: COLOR.muted,
+          ...reveal(f, b2 + 8, 18),
+        }}
+      >
+        <MicIcon size={34} color={COLOR.accent} />
+        <span>
+          Voice of <span style={{ color: COLOR.ink }}>{week.presenter.name}</span> · {week.presenter.role.split(",")[0]}
+        </span>
+      </div>
+      <Footnote text={d.footnote} sample={week.sample} top={1330} center start={b2 + 6} />
     </Paper>
   );
 };

@@ -10,10 +10,10 @@ Built with [Remotion](https://remotion.dev) and rough.js.
 
 | # | Scene | What it shows |
 |---|-------|---------------|
-| 1 | Hook | One of three openers (see below) |
+| 1 | Hook | Series opener: title, live gold chart, "Voice of" presenter card |
 | 2 | Scoreboard | Weekly % change across PMEX contracts (bars) |
-| 3 | Metals | Gold price line + support / resistance |
-| 4 | Energy | Crude price line + support / resistance |
+| 3 | Metals | Gold candlestick chart (MA, live price tag) + support / resistance |
+| 4 | Energy | Crude candlestick chart (MA, live price tag) + support / resistance |
 | 5 | Indices | Five daily boxes + weekly total |
 | 6 | Currencies | Dollar vs metals see-saw + FX pair cards |
 | 7 | Levels to watch | S2 / S1 / R1 / R2 ladders, last price, bias |
@@ -22,7 +22,7 @@ Built with [Remotion](https://remotion.dev) and rough.js.
 
 ## Hook variations
 
-Pick one with `intro.variant` in `src/data/week.ts`. Each has its own voiceover lines.
+The series uses **`headline`** (title card) so every upload opens the same way. The other two stay available via `intro.variant` in `src/data/week.ts`. Each has its own voiceover lines.
 Preview all three in Studio under **Hooks**.
 
 | Variant | Opens with | Voiceover file |
@@ -31,11 +31,17 @@ Preview all three in Studio under **Hooks**.
 | `numbers` | Best vs worst mover, numbers counting up/down | `intro-numbers.mp3` |
 | `question` | "Can gold break $4,400?": price line climbing to the ceiling | `intro-question.mp3` |
 
+## Presenter
+
+`presenter` in `src/data/week.ts` (currently **Riyan Mughal, Research Analyst, Floret Capitals**) appears on the
+hook's "Voice of" card, as a byline on every scene, and in the sign-off.
+
 ## Weekly workflow
 
 1. **Edit `src/data/week.ts`**. This one file holds the script and all the numbers.
    - `vo`: the voiceover for each scene, one line per beat. Each line triggers the next animation step.
    - Headline markup: `*amber accent*`, `~red (falling)~`, `^green (rising)^`.
+   - Chart scenes take daily bars as `[open, high, low, close]` (last 20 sessions).
    - Set `sample: false` once the figures are real (this removes the red "sample figures" note).
 2. **Export the voiceover script** for the voice artist or TTS tool:
    ```bash

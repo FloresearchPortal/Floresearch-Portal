@@ -4,12 +4,13 @@
 
 Record one file per scene and save it as `public/vo/<file>`. Pause briefly between lines: each line triggers the next animation step.
 
-## Hook: three variations (using **C · Question**)
+## Hook: three variations (using **A · Title card**)
 
-### A · Title card → `intro-headline.mp3`  _(~4s)_
+### A · Title card → `intro-headline.mp3` ✅ in use  _(~7s)_
 
 1. Your PMEX week, in ninety seconds.
-2. Metals, energy, indices and currencies. Let's go.
+2. I'm Riyan Mughal, research analyst at Floret Capitals.
+3. Metals, energy, indices and currencies. Let's go.
 
 ### B · Big numbers → `intro-numbers.mp3`  _(~7s)_
 
@@ -17,7 +18,7 @@ Record one file per scene and save it as `public/vo/<file>`. Pause briefly betwe
 2. Natural gas, down five.
 3. One week, two very different stories. Here's your PMEX week in ninety seconds.
 
-### C · Question → `intro-question.mp3` ✅ in use  _(~7s)_
+### C · Question → `intro-question.mp3`  _(~7s)_
 
 1. Gold is knocking on forty-four hundred.
 2. So close. Will it finally break through?
@@ -71,11 +72,11 @@ Record one file per scene and save it as `public/vo/<file>`. Pause briefly betwe
 3. Expect volatility to stay high.
 4. The big question: can gold finally clear forty-four hundred?
 
-## Sign-off → `outro.mp3`  _(~7s)_
+## Sign-off → `outro.mp3`  _(~8s)_
 
 1. Metals strong. Energy weak. Dollar on the back foot.
 2. That's the week on PMEX.
-3. Follow Floret Capitals for next week's review.
+3. I'm Riyan Mughal for Floret Capitals. See you next week.
 
 ---
-Total: 246 words, about 82 seconds at a brisk Reels pace (~180 words/min).
+Total: 250 words, about 83 seconds at a brisk Reels pace (~180 words/min).
