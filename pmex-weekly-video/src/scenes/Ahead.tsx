@@ -22,7 +22,7 @@ export const Ahead: React.FC<SceneProps> = ({ week, t }) => {
   const span = Math.max(24, b2 - b1 - 8);
   const at = (i: number) => b1 + (i / n) * span;
   // needle: 0 → left (180°), 1 → right (360°), with an overshoot wobble
-  const v = interpolate(f, [b2, b2 + 40], [0.08, d.gaugeValue], {
+  const v = interpolate(f, [b2, b2 + 26], [0.08, d.gaugeValue], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.bezier(0.3, 1.6, 0.5, 1),

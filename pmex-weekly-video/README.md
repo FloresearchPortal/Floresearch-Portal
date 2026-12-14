@@ -4,7 +4,7 @@ A faceless, voiceover-driven explainer video for the weekly PMEX technical revie
 "sketch-note" style with Floret Capitals branding (Rubik/Karla, Floret gold, amber and charcoal, from floretcapitals.com).
 Built with [Remotion](https://remotion.dev) and rough.js.
 
-**Output:** 1080×1920, 30 fps MP4, about 2 minutes. The bottom ~400 px is kept clear for the Reels/Shorts UI.
+**Output:** 1080×1920, 30 fps MP4, about 90 seconds, fast-paced. The bottom ~400 px is kept clear for the Reels/Shorts UI.
 
 ## Scenes
 
@@ -33,7 +33,7 @@ Built with [Remotion](https://remotion.dev) and rough.js.
 3. **Record one file per scene** into `public/vo/`: `intro.mp3`, `scoreboard.mp3`, `metals.mp3`, `energy.mp3`,
    `indices.mp3`, `fx.mp3`, `levels.mp3`, `ahead.mp3`, `outro.mp3`.
    Each scene stretches to its recording, and each line's animation lands where the line falls in it.
-   Without recordings, timing is estimated from word count (~165 words/min).
+   Without recordings, timing is estimated from word count (~180 words/min). `SPEED` in `src/lib/anim.ts` sets how snappy the animations are.
 4. *(Optional)* add a music bed: put e.g. `music.mp3` in `public/` and set `musicFile: "music.mp3"`.
 5. **Preview and render:**
    ```bash

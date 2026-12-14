@@ -15,7 +15,7 @@ export const Fx: React.FC<SceneProps> = ({ week, t }) => {
   const f = useCurrentFrame();
   const d = week.fx;
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
-  const tilt = interpolate(f, [b1, b1 + 34], [0, -9], {
+  const tilt = interpolate(f, [b1, b1 + 22], [0, -9], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.bezier(0.34, 1.45, 0.64, 1),

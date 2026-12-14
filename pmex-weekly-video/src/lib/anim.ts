@@ -3,14 +3,17 @@ import { Easing, interpolate } from "remotion";
 export const ease = Easing.bezier(0.16, 1, 0.3, 1);
 export const drawEase = Easing.bezier(0.45, 0, 0.25, 1);
 
-/** 0→1 progress between `start` and `start + dur` (frames), clamped. */
+/** Global animation speed: < 1 makes every draw-on and reveal snappier. */
+export const SPEED = 0.65;
+
+/** 0→1 progress between `start` and `start + dur × SPEED` (frames), clamped. */
 export const prog = (
   frame: number,
   start: number,
   dur: number,
   easing: (t: number) => number = ease,
 ) =>
-  interpolate(frame, [start, start + dur], [0, 1], {
+  interpolate(frame, [start, start + Math.max(1, dur * SPEED)], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing,

@@ -1,6 +1,6 @@
 import React from "react";
 import { z } from "zod";
-import { AbsoluteFill, CalculateMetadataFunction, Sequence, interpolate, staticFile, useVideoConfig } from "remotion";
+import { AbsoluteFill, CalculateMetadataFunction, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
@@ -30,15 +30,15 @@ export const VideoSchema = WeekSchema.extend({
 export type VideoProps = z.infer<typeof VideoSchema>;
 
 export const SCENES: Record<SceneId, { title: string; render: React.FC<SceneProps>; minSeconds: number }> = {
-  intro: { title: "Intro", render: Intro, minSeconds: 5 },
-  scoreboard: { title: "Scoreboard", render: Scoreboard, minSeconds: 8 },
-  metals: { title: "Metals", render: (p) => <ChartScene {...p} data={p.week.metals} />, minSeconds: 9 },
-  energy: { title: "Energy", render: (p) => <ChartScene {...p} data={p.week.energy} />, minSeconds: 9 },
-  indices: { title: "Indices", render: Indices, minSeconds: 8 },
-  fx: { title: "Currencies", render: Fx, minSeconds: 8 },
-  levels: { title: "Levels", render: Levels, minSeconds: 10 },
-  ahead: { title: "Week ahead", render: Ahead, minSeconds: 8 },
-  outro: { title: "Outro", render: Outro, minSeconds: 6 },
+  intro: { title: "Intro", render: Intro, minSeconds: 4 },
+  scoreboard: { title: "Scoreboard", render: Scoreboard, minSeconds: 7 },
+  metals: { title: "Metals", render: (p) => <ChartScene {...p} data={p.week.metals} />, minSeconds: 7 },
+  energy: { title: "Energy", render: (p) => <ChartScene {...p} data={p.week.energy} />, minSeconds: 7 },
+  indices: { title: "Indices", render: Indices, minSeconds: 6 },
+  fx: { title: "Currencies", render: Fx, minSeconds: 6 },
+  levels: { title: "Levels", render: Levels, minSeconds: 9 },
+  ahead: { title: "Week ahead", render: Ahead, minSeconds: 7 },
+  outro: { title: "Outro", render: Outro, minSeconds: 5 },
 };
 
 const voPath = (week: WeekData, id: SceneId) => `${week.voFolder}/${id}.mp3`;
@@ -51,9 +51,20 @@ export const timingFor = async (week: WeekData, id: SceneId, fps: number): Promi
 /** One scene plus its voiceover track. */
 export const SceneWithVo: React.FC<{ id: SceneId; week: WeekData; t: SceneTiming }> = ({ id, week, t }) => {
   const Render = SCENES[id].render;
+  const frame = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <Render week={week} t={t} />
+      <AbsoluteFill
+        style={{
+          scale: interpolate(frame, [0, 12], [1.045, 1], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+            easing: Easing.bezier(0.16, 1, 0.3, 1),
+          }),
+        }}
+      >
+        <Render week={week} t={t} />
+      </AbsoluteFill>
       {t.hasVo ? (
         <Sequence from={LEAD} layout="none">
           <Audio src={staticFile(voPath(week, id))} />

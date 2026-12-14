@@ -25,10 +25,10 @@ export const week: WeekData = {
   // 1 ─ Title card ─────────────────────────────────────────────────────────
   intro: {
     vo: [
-      "Here's your PMEX weekly technical review, for the week of December seventh to eleventh.",
-      "Metals, energy, indices and currencies, in about two minutes.",
+      "Your PMEX week, in ninety seconds.",
+      "Metals, energy, indices and currencies. Let's go.",
     ],
-    headline: "The week on PMEX,\n*explained.*",
+    headline: "The week on PMEX,\n*in 90 seconds.*",
     markets: ["Metals", "Energy", "Indices", "Currencies"],
   },
 
@@ -36,9 +36,9 @@ export const week: WeekData = {
   scoreboard: {
     vo: [
       "First, the scoreboard.",
-      "Silver led the week, up more than three percent, with gold and copper close behind.",
-      "Energy was the weak spot. Crude fell more than two and a half percent, and natural gas lost over five.",
-      "US index futures were mixed, and the dollar slipped against the euro.",
+      "Silver led the pack, up over three percent, with gold and copper right behind.",
+      "Energy sank. Crude dropped two and a half percent, and natural gas lost five.",
+      "Index futures were mixed, and the dollar slipped against the euro.",
     ],
     headline: "The week's *scoreboard*",
     // `beat` = which voiceover line reveals the bar
@@ -59,10 +59,10 @@ export const week: WeekData = {
   // 3 ─ Metals: gold chart with key levels ─────────────────────────────────
   metals: {
     vo: [
-      "Starting with metals, and gold.",
-      "Prices climbed steadily all week, settling at four thousand three hundred and eighty six dollars.",
-      "First support sits at forty-three twenty. The big test is resistance at forty-four hundred.",
-      "A clean close above it opens the door to higher prices.",
+      "Gold.",
+      "It climbed all week, settling at forty-three eighty-six.",
+      "Support sits at forty-three twenty. The ceiling is forty-four hundred.",
+      "Break that, and the door opens higher.",
     ],
     headline: "Gold *knocks*\non $4,400",
     contract: "GOLD · USD/oz",
@@ -85,10 +85,10 @@ export const week: WeekData = {
   // 4 ─ Energy: crude chart with key levels ────────────────────────────────
   energy: {
     vo: [
-      "Crude oil told the opposite story.",
-      "WTI slid through the week and settled at fifty-seven forty.",
-      "That broke support at fifty-eight fifty, which now turns into resistance.",
-      "Next support is fifty-six dollars.",
+      "Crude went the other way.",
+      "WTI slid all week, down to fifty-seven forty.",
+      "It broke support at fifty-eight fifty, and that level now caps prices.",
+      "Next floor: fifty-six dollars.",
     ],
     headline: "Crude ~slips~\nthrough support",
     contract: "WTI CRUDE · USD/bbl",
@@ -111,9 +111,9 @@ export const week: WeekData = {
   // 5 ─ Indices: five days ─────────────────────────────────────────────────
   indices: {
     vo: [
-      "On to the indices.",
-      "Nasdaq 100 futures swung day to day. Up on Monday, down on Tuesday, then a strong Wednesday, and two soft sessions to finish.",
-      "Net result: up just under half a percent on the week.",
+      "Nasdaq 100 futures.",
+      "Up Monday, down Tuesday, a big Wednesday, then two soft sessions.",
+      "Net result: up four tenths of a percent.",
     ],
     headline: "Five days of the\n*Nasdaq*",
     contract: "NASDAQ 100 FUTURES",
@@ -132,9 +132,9 @@ export const week: WeekData = {
   // 6 ─ Currencies: see-saw ────────────────────────────────────────────────
   fx: {
     vo: [
-      "Now currencies.",
-      "The US dollar softened. EUR/USD gained seven tenths of a percent, and the yen firmed too.",
-      "A weaker dollar tends to lift dollar-priced metals. It's one reason gold and silver had a good week.",
+      "Currencies.",
+      "The dollar softened. EUR/USD gained seven tenths, and the yen firmed.",
+      "A weaker dollar lifts metals. One driver, but not the whole story.",
     ],
     headline: "The dollar ~softens~",
     lowSide: "US dollar",
@@ -151,11 +151,11 @@ export const week: WeekData = {
   // 7 ─ Levels to watch next week ──────────────────────────────────────────
   levels: {
     vo: [
-      "Here are the levels to watch next week.",
-      "Gold: support at forty-three twenty, resistance at forty-four hundred.",
-      "Crude: resistance at fifty-eight fifty, support at fifty-six.",
-      "Nasdaq 100: holding above twenty-five thousand six hundred keeps the bias positive.",
-      "And EUR/USD: watch one point one seven six on the upside.",
+      "Your levels for next week.",
+      "Gold: support forty-three twenty, resistance forty-four hundred.",
+      "Crude: capped at fifty-eight fifty, support at fifty-six.",
+      "Nasdaq: bullish while above twenty-five six hundred.",
+      "EUR/USD: watch one seventeen sixty.",
     ],
     headline: "Levels to *watch*",
     items: [
@@ -170,10 +170,10 @@ export const week: WeekData = {
   // 8 ─ The week ahead ─────────────────────────────────────────────────────
   ahead: {
     vo: [
-      "So, what's ahead?",
-      "US inflation data on Tuesday, the weekly crude inventory report on Wednesday, and a Bank of Japan decision on Friday.",
-      "Expect volatility to stay elevated into the holidays.",
-      "The big question for next week: can gold finally clear forty-four hundred?",
+      "Coming up.",
+      "US inflation on Tuesday, crude inventories Wednesday, and the Bank of Japan on Friday.",
+      "Expect volatility to stay high.",
+      "The big question: can gold finally clear forty-four hundred?",
     ],
     headline: "The week *ahead*",
     events: [
@@ -190,9 +190,9 @@ export const week: WeekData = {
   // 9 ─ Sign-off ───────────────────────────────────────────────────────────
   outro: {
     vo: [
-      "Metals strong, energy weak, and the dollar on the back foot.",
+      "Metals strong. Energy weak. Dollar on the back foot.",
       "That's the week on PMEX.",
-      "This has been Floret Capitals. See you next week.",
+      "Follow Floret Capitals for next week's review.",
     ],
     lines: ["Metals ^strong^.", "Energy ~weak~.", "Dollar on the *back foot*."],
     sub: "That's the week on PMEX.",
