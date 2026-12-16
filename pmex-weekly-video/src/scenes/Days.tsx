@@ -4,15 +4,15 @@ import { fmtPct, prog, reveal, useVFrame } from "../lib/anim";
 import { RLine, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
+import type { SceneOf } from "../data/schema";
 import type { SceneProps } from "./types";
 
 const BW = 280;
 const BH = 210;
 const GAP = 30;
 
-export const Indices: React.FC<SceneProps> = ({ week, t }) => {
+export const Days: React.FC<SceneProps<SceneOf<"days">>> = ({ week, t, scene: d }) => {
   const f = useVFrame();
-  const d = week.indices;
   const [b0, b1, b2] = [0, 1, 2].map((i) => beatAt(t, i));
   const n = d.days.length;
   const row1 = Math.ceil(n / 2);

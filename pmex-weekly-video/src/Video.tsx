@@ -4,57 +4,57 @@ import { AbsoluteFill, CalculateMetadataFunction, Easing, Sequence, interpolate,
 import { Audio } from "@remotion/media";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
-import { SCENE_IDS, SceneId, WeekData, WeekSchema, voFile, voFor } from "./data/schema";
+import { Scene, WeekData, WeekSchema, voFile } from "./data/schema";
 import { FADE, LEAD, SceneTiming, computeTiming, voDuration } from "./lib/timing";
 import { BASE_FPS, useVFrame } from "./lib/anim";
 import { FPS } from "./theme";
-import { Intro } from "./scenes/Intro";
-import { Scoreboard } from "./scenes/Scoreboard";
+import { Hook } from "./scenes/Hook";
+import { Stat } from "./scenes/Stat";
+import { Scenarios } from "./scenes/Scenarios";
+import { Calendar } from "./scenes/Calendar";
+import { Balance } from "./scenes/Balance";
 import { ChartScene } from "./scenes/ChartScene";
-import { Indices } from "./scenes/Indices";
-import { Fx } from "./scenes/Fx";
+import { Scoreboard } from "./scenes/Scoreboard";
+import { Days } from "./scenes/Days";
 import { Levels } from "./scenes/Levels";
-import { Ahead } from "./scenes/Ahead";
 import { Outro } from "./scenes/Outro";
 import type { SceneProps } from "./scenes/types";
 
-const timingSchema = z.object({
-  duration: z.number(),
-  beats: z.array(z.number()),
-  voEnd: z.number(),
-  hasVo: z.boolean(),
-});
+const timingSchema = z.object({ duration: z.number(), beats: z.array(z.number()), voEnd: z.number(), hasVo: z.boolean() });
 
 export const VideoSchema = WeekSchema.extend({
   /** Filled in automatically from the voiceover files / script. Do not edit. */
-  timings: z.record(z.string(), timingSchema).optional(),
+  timings: z.array(timingSchema).optional(),
 });
 export type VideoProps = z.infer<typeof VideoSchema>;
 
-export const SCENES: Record<SceneId, { title: string; render: React.FC<SceneProps>; minSeconds: number }> = {
-  intro: { title: "Hook", render: Intro, minSeconds: 4 },
-  scoreboard: { title: "Scoreboard", render: Scoreboard, minSeconds: 7 },
-  metals: { title: "Metals", render: (p) => <ChartScene {...p} data={p.week.metals} />, minSeconds: 7 },
-  energy: { title: "Energy", render: (p) => <ChartScene {...p} data={p.week.energy} />, minSeconds: 7 },
-  indices: { title: "Indices", render: Indices, minSeconds: 6 },
-  fx: { title: "Currencies", render: Fx, minSeconds: 6 },
-  levels: { title: "Levels", render: Levels, minSeconds: 9 },
-  ahead: { title: "Week ahead", render: Ahead, minSeconds: 7 },
-  outro: { title: "Outro", render: Outro, minSeconds: 5 },
+/** Scene library: layout + minimum on-screen time per scene type. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const LIBRARY: Record<Scene["type"], { render: React.FC<SceneProps<any>>; minSeconds: number }> = {
+  hook: { render: Hook, minSeconds: 5 },
+  stat: { render: Stat, minSeconds: 7 },
+  scenarios: { render: Scenarios, minSeconds: 8 },
+  calendar: { render: Calendar, minSeconds: 6 },
+  balance: { render: Balance, minSeconds: 6 },
+  chart: { render: ChartScene, minSeconds: 7 },
+  scoreboard: { render: Scoreboard, minSeconds: 7 },
+  days: { render: Days, minSeconds: 6 },
+  levels: { render: Levels, minSeconds: 9 },
+  outro: { render: Outro, minSeconds: 6 },
 };
 
 /** Beat frames (30/s) → output frames. */
 export const toFrames = (beatFrames: number) => Math.round((beatFrames * FPS) / BASE_FPS);
 
 /** Scene timing, in beat frames, from its voiceover file or (if missing) the script's word count. */
-export const timingFor = async (week: WeekData, id: SceneId): Promise<SceneTiming> => {
-  const secs = await voDuration(voFile(week, id));
-  return computeTiming(voFor(week, id), secs, BASE_FPS, SCENES[id].minSeconds);
+export const timingFor = async (week: WeekData, scene: Scene): Promise<SceneTiming> => {
+  const secs = await voDuration(voFile(week, scene));
+  return computeTiming(scene.vo, secs, BASE_FPS, LIBRARY[scene.type].minSeconds);
 };
 
 /** One scene plus its voiceover track, with a gentle settle-in on entry. */
-export const SceneWithVo: React.FC<{ id: SceneId; week: WeekData; t: SceneTiming }> = ({ id, week, t }) => {
-  const Render = SCENES[id].render;
+export const SceneWithVo: React.FC<{ week: WeekData; scene: Scene; t: SceneTiming }> = ({ week, scene, t }) => {
+  const Render = LIBRARY[scene.type].render;
   const f = useVFrame();
   return (
     <AbsoluteFill>
@@ -67,11 +67,11 @@ export const SceneWithVo: React.FC<{ id: SceneId; week: WeekData; t: SceneTiming
           }),
         }}
       >
-        <Render week={week} t={t} />
+        <Render week={week} scene={scene} t={t} />
       </AbsoluteFill>
       {t.hasVo ? (
         <Sequence from={toFrames(LEAD)} layout="none">
-          <Audio src={staticFile(voFile(week, id))} />
+          <Audio src={staticFile(voFile(week, scene))} />
         </Sequence>
       ) : null}
     </AbsoluteFill>
@@ -79,10 +79,9 @@ export const SceneWithVo: React.FC<{ id: SceneId; week: WeekData; t: SceneTiming
 };
 
 export const calculateVideoMetadata: CalculateMetadataFunction<VideoProps> = async ({ props }) => {
-  const entries = await Promise.all(SCENE_IDS.map(async (id) => [id, await timingFor(props, id)] as const));
-  const timings = Object.fromEntries(entries) as Record<SceneId, SceneTiming>;
-  const total = entries.reduce((a, [, t]) => a + toFrames(t.duration), 0) - toFrames(FADE) * (entries.length - 1);
-  return { durationInFrames: total, props: { ...props, timings } };
+  const timings = await Promise.all(props.scenes.map((s) => timingFor(props, s)));
+  const total = timings.reduce((a, t) => a + toFrames(t.duration), 0) - toFrames(FADE) * Math.max(0, timings.length - 1);
+  return { durationInFrames: Math.max(1, total), props: { ...props, timings } };
 };
 
 export const PmexWeekly: React.FC<VideoProps> = ({ timings, ...week }) => {
@@ -91,18 +90,18 @@ export const PmexWeekly: React.FC<VideoProps> = ({ timings, ...week }) => {
   return (
     <AbsoluteFill>
       <TransitionSeries>
-        {SCENE_IDS.flatMap((id, i) => {
-          const t = timings[id];
+        {week.scenes.flatMap((scene, i) => {
+          const t = timings[i];
           const seq = (
-            <TransitionSeries.Sequence key={id} name={SCENES[id].title} durationInFrames={toFrames(t.duration)}>
-              <SceneWithVo id={id} week={week} t={t} />
+            <TransitionSeries.Sequence key={scene.id} name={`${scene.id} · ${scene.type}`} durationInFrames={toFrames(t.duration)}>
+              <SceneWithVo week={week} scene={scene} t={t} />
             </TransitionSeries.Sequence>
           );
           return i === 0
             ? [seq]
             : [
                 <TransitionSeries.Transition
-                  key={`${id}-fade`}
+                  key={`${scene.id}-fade`}
                   presentation={fade()}
                   timing={linearTiming({ durationInFrames: toFrames(FADE), easing: Easing.bezier(0.42, 0, 0.58, 1) })}
                 />,

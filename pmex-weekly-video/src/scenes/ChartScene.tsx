@@ -5,12 +5,10 @@ import { RCircle } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { TradingChart } from "../lib/TradingChart";
 import { beatAt } from "../lib/timing";
-import type { WeekData } from "../data/schema";
+import type { SceneOf } from "../data/schema";
 import type { SceneProps } from "./types";
 
-type ChartData = WeekData["metals"];
-
-export const ChartScene: React.FC<SceneProps & { data: ChartData }> = ({ week, t, data }) => {
+export const ChartScene: React.FC<SceneProps<SceneOf<"chart">>> = ({ week, t, scene: data }) => {
   const f = useVFrame();
   const [b0, b2, b3] = [0, 2, 3].map((i) => beatAt(t, i));
   const n = data.candles.length;

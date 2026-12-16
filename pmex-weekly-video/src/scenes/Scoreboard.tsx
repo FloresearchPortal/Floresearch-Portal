@@ -4,11 +4,11 @@ import { fmtPct, prog, reveal, useVFrame } from "../lib/anim";
 import { RLine, RRect } from "../lib/rough";
 import { SceneFrame, Txt } from "../lib/ui";
 import { beatAt } from "../lib/timing";
+import type { SceneOf } from "../data/schema";
 import type { SceneProps } from "./types";
 
-export const Scoreboard: React.FC<SceneProps> = ({ week, t }) => {
+export const Scoreboard: React.FC<SceneProps<SceneOf<"scoreboard">>> = ({ week, t, scene: d }) => {
   const f = useVFrame();
-  const d = week.scoreboard;
   const n = d.items.length;
   const top = 500;
   const rowH = Math.min(100, 880 / n);

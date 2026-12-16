@@ -1,4 +1,4 @@
-import type { WeekData } from "../data/schema";
+import type { Scene, WeekData } from "../data/schema";
 import type { SceneTiming } from "../lib/timing";
 
-export type SceneProps = { week: WeekData; t: SceneTiming };
+export type SceneProps<S extends Scene = Scene> = { week: WeekData; scene: S; t: SceneTiming };

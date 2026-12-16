@@ -2,81 +2,42 @@
 
 **Week of Dec 7 – 11, 2026** · Voice: Riyan Mughal, Research Analyst, Floret Capitals
 
-Record one file per scene and save it as `public/vo/<file>`. Pause briefly between lines: each line triggers the next animation step.
+Record one file per scene and save it as `public/vo/<file>`. Pause briefly between lines: each line starts the next animation.
 
-## Hook: three variations (using **A · Title card**)
+## 1. intro (hook) → `intro.mp3`  _(~7s)_
 
-### A · Title card → `intro-headline.mp3` ✅ in use  _(~8s)_
+1. Hello traders, I hope you are doing well.
+2. I am Riyan Mughal from Floret Capitals.
+3. Or yeh hayn iss week ki market updates.
 
-1. Aap ka PMEX week, sirf 90 seconds mein.
-2. Main hoon Riyan Mughal, Floret Capitals se research analyst.
-3. Metals, energy, indices aur currencies. Chaliye!
+## 2. nfp (stat) → `nfp.mp3`  _(~11s)_
 
-### B · Big numbers → `intro-numbers.mp3`  _(~10s)_
+1. Pichlay haftay U.S. Nonfarm Payrolls mein 6,000 jobs ka decline record hua,
+2. jis ki wajah se dollar par pressure aya
+3. aur gold samait other metals mein bullish momentum dekhne ko mila.
 
-1. Silver, 3 percent upar.
-2. Natural gas, 5 percent neeche.
-3. Aik hafta, do bilkul mukhtalif kahaniyan. Yeh hai aap ka PMEX week, 90 seconds mein.
+## 3. fed (scenarios) → `fed.mp3`  _(~22s)_
 
-### C · Question → `intro-question.mp3`  _(~10s)_
+1. Lekin ab traders ki nazar December 9 ke Federal Reserve Interest Rate Decision par hai.
+2. Agar Fed interest rates mein 25 basis points ka izafa karta hai, toh dollar ko support mil sakti hai,
+3. jabke gold aur silver mein selling pressure dekhne ko mil sakta hai.
+4. Lekin agar Fed market expectations ke opposite decision leta hai, toh metals mein strong rebound bhi aa sakta hai.
 
-1. Gold 4,400 ke darwaze par dastak de raha hai.
-2. Bas thora sa faasla. Kya yeh level toot jayega?
-3. Yeh hai aap ka PMEX week, 90 seconds mein.
+## 4. events (calendar) → `events.mp3`  _(~11s)_
 
-## Scoreboard → `scoreboard.mp3`  _(~14s)_
+1. Iske baad Fed Chair Kevin Warsh ki press conference
+2. aur December 10 ki U.S. CPI report bhi important hongi,
+3. jo inflation aur future interest rate expectations ke hawalay se further clarity provide karengi.
 
-1. Sab se pehle, scoreboard.
-2. Silver sab se aage, 3 percent se zyada upar, gold aur copper bhi saath.
-3. Energy mein girawat. Crude dhai percent neeche, natural gas 5 percent.
-4. Indices mixed, aur dollar euro ke muqablay mein kamzor.
+## 5. outlook (balance) → `outlook.mp3`  _(~9s)_
 
-## Metals → `metals.mp3`  _(~11s)_
+1. Overall, yeh hafta dollar aur metals dono ke liye kaafi important rehne wala hai,
+2. kyun ke in releases se markets ko apni next direction mil sakti hai.
 
-1. Pehle gold.
-2. Poora hafta upar gaya, aur 4,386 par settle hua.
-3. Support 4,320 par hai, aur asal rukawat 4,400 par.
-4. Yeh toota, to rasta upar khulta hai.
+## 6. outro (outro) → `outro.mp3`  _(~8s)_
 
-## Energy → `energy.mp3`  _(~12s)_
-
-1. Crude ki kahani bilkul ulat rahi.
-2. WTI poora hafta phisalta raha, aur 57.40 tak aa gaya.
-3. 58.50 ka support toota, ab yehi resistance hai.
-4. Agla support 56 dollar par hai.
-
-## Indices → `indices.mp3`  _(~8s)_
-
-1. Ab Nasdaq 100 futures.
-2. Monday upar, Tuesday neeche, Wednesday zabardast, phir do kamzor din.
-3. Hafte mein takreeban 0.4 percent upar.
-
-## Currencies → `fx.mp3`  _(~7s)_
-
-1. Ab currencies.
-2. Dollar kamzor hua, EUR/USD 0.7 percent upar.
-3. Kamzor dollar metals ko sahara deta hai. Aik wajah, poori kahani nahi.
-
-## Levels to watch → `levels.mp3`  _(~12s)_
-
-1. Aglay hafte ke ahem levels.
-2. Gold: support 4,320, resistance 4,400.
-3. Crude: rukawat 58.50, support 56.
-4. Nasdaq: 25,600 se upar, bias positive.
-5. EUR/USD: 1.1760 par nazar rakhein.
-
-## Week ahead → `ahead.mp3`  _(~10s)_
-
-1. Aglay hafte kya hai?
-2. Tuesday US inflation, Wednesday crude inventories, Friday Bank of Japan.
-3. Volatility zyada rehne ka imkaan hai.
-4. Bara sawal: kya gold 4,400 paar kar payega?
-
-## Sign-off → `outro.mp3`  _(~7s)_
-
-1. Metals mazboot, energy kamzor, aur dollar dabao mein.
-2. Yeh tha PMEX ka hafta.
-3. Main Riyan Mughal, Floret Capitals. Aglay hafte phir milenge.
+1. Agar aap bhi aisi hi timely market updates aur important financial insights hasil karna chahtay hain,
+2. toh Floret Capitals ko follow karna na bhoolain.
 
 ---
-Total: 273 words, about 88 seconds at a brisk pace (numbers counted as ~3 words).
+About 68 seconds of narration at a brisk pace.
